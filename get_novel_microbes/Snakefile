@@ -2,6 +2,11 @@
 import os
 from os.path import join
 
+# Software environments are managed by pixi (see pixi.toml at the repository root).
+PIXI_MANIFEST = os.path.abspath(os.path.join(workflow.basedir, '..', 'pixi.toml'))
+def pixi(env):
+    return f"pixi run --frozen --manifest-path {PIXI_MANIFEST} -e {env} "
+
 genomad_db = "/mnt/hpccs01/home/n10927662/db/genomad_db"
 output_dir = "/home/n10927662/rossenzhao/lyrebird-benchmarking/get_novel_microbes/genomad"
 os.makedirs(output_dir, exist_ok=True)
@@ -37,8 +42,6 @@ rule genomad:
     resources:
         mem_mb=20 * 1024,
         runtime=8 * 60,
-    conda:
-        "genomad"
     # log:
     #     join("logs", "genomad_find_proviruses_{sample}.log")
     shell:
@@ -46,4 +49,4 @@ rule genomad:
         # genomad annotate --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}; 
         # genomad find-proviruses --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}
         # """
-        "genomad end-to-end --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}"
+        pixi('genomad') + "genomad end-to-end --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}"

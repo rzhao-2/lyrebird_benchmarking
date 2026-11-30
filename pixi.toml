@@ -1,0 +1,72 @@
+[workspace]
+authors = ["Ben Woodcroft <benjwoodcroft@gmail.com>"]
+channels = ["conda-forge", "bioconda"]
+name = "242_lyrebird_benchmarking_with_weebill"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+
+# Master environment (formerly env.yml): runs snakemake, notebooks and plotting.
+[dependencies]
+python = ">=3.10"
+snakemake = "*"
+snakemake-executor-plugin-cluster-generic = "*"
+polars = "*"
+extern = "*"
+jupyterlab = "*"
+nbconvert = "*"
+r-base = "*"
+r-irkernel = "*"
+"r-data.table" = "*"
+r-ggplot2 = "*"
+r-ggbeeswarm = "*"
+ncbi-datasets-cli = "*"
+bird_tool_utils_python = "*"
+tqdm = "*"
+scipy = "*"
+r-ggpubr = "*"
+r-patchwork = "*"
+r-svglite = "*"
+pyarrow = "*"
+
+# Per-tool environments, used by snakemake rules via `pixi run -e <env>`.
+# These are kept separate from the default environment so that pinned tool
+# versions don't constrain each other.
+
+# Read simulation (formerly envs/art.yml)
+[feature.art.dependencies]
+python = ">=3.10"
+art = "*"
+pandas = "*"
+extern = "*"
+polars = "*"
+pyarrow = "*"
+
+# Used for condensed_profile_to_biobox.py (formerly envs/singlem.yml)
+[feature.singlem.dependencies]
+singlem = "==0.16.0"
+
+# Lyrebird runs (formerly the named conda env "singlem-v0.19.0")
+[feature.lyrebird.dependencies]
+singlem = "==0.19.0"
+
+# formerly envs/opal.yml
+[feature.opal.dependencies]
+cami-opal = "==1.0.11"
+
+# formerly the named conda env "metaphlan-v4.2.2"
+[feature.metaphlan.dependencies]
+metaphlan = "==4.2.2"
+
+# formerly the named conda env "genomad"
+[feature.genomad.dependencies]
+genomad = "*"
+
+[environments]
+art = { features = ["art"], no-default-feature = true }
+singlem = { features = ["singlem"], no-default-feature = true }
+lyrebird = { features = ["lyrebird"], no-default-feature = true }
+opal = { features = ["opal"], no-default-feature = true }
+metaphlan = { features = ["metaphlan"], no-default-feature = true }
+genomad = { features = ["genomad"], no-default-feature = true }
