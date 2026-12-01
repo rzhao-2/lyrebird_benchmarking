@@ -93,22 +93,22 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 marine9.biobox	kingdom	Bray-Curtis distance	SAMPLEID	0.0
 marine9.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.0
 marine9.biobox	class	Bray-Curtis distance	SAMPLEID	0.0
-marine9.biobox	order	Bray-Curtis distance	SAMPLEID	0.12418062636562271
-marine9.biobox	family	Bray-Curtis distance	SAMPLEID	0.12418062636562271
-marine9.biobox	genus	Bray-Curtis distance	SAMPLEID	0.12418062636562271
-marine9.biobox	species	Bray-Curtis distance	SAMPLEID	0.12418062636562271
+marine9.biobox	order	Bray-Curtis distance	SAMPLEID	0.007890122735242535
+marine9.biobox	family	Bray-Curtis distance	SAMPLEID	0.03321256038647338
+marine9.biobox	genus	Bray-Curtis distance	SAMPLEID	0.039805530233971424
+marine9.biobox	species	Bray-Curtis distance	SAMPLEID	0.039805530233971424
 marine9.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 marine9.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 marine9.biobox	class	Shannon diversity	SAMPLEID	0.0
 marine9.biobox	class	Shannon equitability	SAMPLEID	0.0
-marine9.biobox	order	Shannon diversity	SAMPLEID	0.6619803633595343
-marine9.biobox	order	Shannon equitability	SAMPLEID	0.9550357873846742
-marine9.biobox	family	Shannon diversity	SAMPLEID	0.6619803633595343
-marine9.biobox	family	Shannon equitability	SAMPLEID	0.9550357873846742
-marine9.biobox	genus	Shannon diversity	SAMPLEID	0.6619803633595343
-marine9.biobox	genus	Shannon equitability	SAMPLEID	0.9550357873846742
-marine9.biobox	species	Shannon diversity	SAMPLEID	0.6619803633595343
-marine9.biobox	species	Shannon equitability	SAMPLEID	0.9550357873846742
+marine9.biobox	order	Shannon diversity	SAMPLEID	0.6930226673184561
+marine9.biobox	order	Shannon equitability	SAMPLEID	0.9998203653639786
+marine9.biobox	family	Shannon diversity	SAMPLEID	0.7095043544512446
+marine9.biobox	family	Shannon equitability	SAMPLEID	1.023598413655936
+marine9.biobox	genus	Shannon diversity	SAMPLEID	0.7121331617804965
+marine9.biobox	genus	Shannon equitability	SAMPLEID	1.0273909809533002
+marine9.biobox	species	Shannon diversity	SAMPLEID	0.7121331617804965
+marine9.biobox	species	Shannon equitability	SAMPLEID	1.0273909809533002
 marine9.biobox	kingdom	True positives	SAMPLEID	1.0
 marine9.biobox	kingdom	False negatives	SAMPLEID	0.0
 marine9.biobox	kingdom	False positives	SAMPLEID	0.0
@@ -161,20 +161,20 @@ marine9.biobox	species	Jaccard index	SAMPLEID	1.0
 marine9.biobox	kingdom	L1 norm error	SAMPLEID	0.0
 marine9.biobox	phylum	L1 norm error	SAMPLEID	0.0
 marine9.biobox	class	L1 norm error	SAMPLEID	0.0
-marine9.biobox	order	L1 norm error	SAMPLEID	0.24836125273124543
-marine9.biobox	family	L1 norm error	SAMPLEID	0.24836125273124543
-marine9.biobox	genus	L1 norm error	SAMPLEID	0.24836125273124543
-marine9.biobox	species	L1 norm error	SAMPLEID	0.24836125273124543
-marine9.biobox	na	Weighted UniFrac error	SAMPLEID	0.006602269968438944
-marine9.biobox	na	Unweighted UniFrac error	SAMPLEID	2.5120197728892435e-17
-marine9.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	0.9934450109249817
-marine9.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	2.1316282072803005e-16
+marine9.biobox	order	L1 norm error	SAMPLEID	0.01578024547048507
+marine9.biobox	family	L1 norm error	SAMPLEID	0.06428988895382809
+marine9.biobox	genus	L1 norm error	SAMPLEID	0.07656341320864989
+marine9.biobox	species	L1 norm error	SAMPLEID	0.07656341320864989
+marine9.biobox	na	Weighted UniFrac error	SAMPLEID	0.0014175433469705819
+marine9.biobox	na	Unweighted UniFrac error	SAMPLEID	1.2823691460055098
+marine9.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	0.23319696084161298
+marine9.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	14.0
 marine9.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 marine9.biobox	class	Sum of abundances	SAMPLEID	1.0
 marine9.biobox	order	Sum of abundances	SAMPLEID	1.0
-marine9.biobox	family	Sum of abundances	SAMPLEID	1.0
-marine9.biobox	genus	Sum of abundances	SAMPLEID	1.0
-marine9.biobox	species	Sum of abundances	SAMPLEID	1.0
+marine9.biobox	family	Sum of abundances	SAMPLEID	0.9357101110461719
+marine9.biobox	genus	Sum of abundances	SAMPLEID	0.9234365867913502
+marine9.biobox	species	Sum of abundances	SAMPLEID	0.9234365867913502
 marine9.biobox	phylum	Taxon counts	SAMPLEID	1.0
 marine9.biobox	class	Taxon counts	SAMPLEID	1.0
 marine9.biobox	order	Taxon counts	SAMPLEID	2.0

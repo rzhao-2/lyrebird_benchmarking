@@ -1,0 +1,3 @@
+sample	coverage	taxonomy
+2_component_50.1	0.7	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_48_of_Caudoviricetes; f__novel_family_23_of_novel_order_48_of_Caudoviricetes; g__Anayavirus
+2_component_50.1	10.31	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_48_of_Caudoviricetes; f__novel_family_23_of_novel_order_48_of_Caudoviricetes; g__Anayavirus; s__Anayavirus_yunkel11

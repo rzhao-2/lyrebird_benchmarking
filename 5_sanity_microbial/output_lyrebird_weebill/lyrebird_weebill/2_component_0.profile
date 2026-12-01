@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_0.1	10.38	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_183_of_novel_order_237_of_Caudoviricetes; g__Lederbergvirus; s__Lederbergvirus_Sf6

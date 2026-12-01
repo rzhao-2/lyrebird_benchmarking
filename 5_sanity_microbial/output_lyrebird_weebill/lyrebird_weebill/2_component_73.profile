@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_73.1	10.17	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_213_of_Caudoviricetes; f__novel_family_20_of_novel_order_213_of_Caudoviricetes; g__Taranisvirus; s__Taranisvirus_taranis

@@ -1,2 +1,3 @@
 sample	coverage	taxonomy
-2_component_62.1	7.86	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_178_of_novel_order_237_of_Caudoviricetes; g__Beograduvirus; s__Beograduvirus_Xaf18
+2_component_62.1	0.29	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes
+2_component_62.1	8.47	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_81_of_novel_order_237_of_Caudoviricetes; g__Byrnievirus|Saikungvirus|Cuauhtlivirus|Kwaitsingvirus|Wanchaivirus|Wongtaivirus; s__Wongtaivirus_HK542

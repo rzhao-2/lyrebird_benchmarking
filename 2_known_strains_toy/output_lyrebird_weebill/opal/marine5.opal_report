@@ -1,0 +1,183 @@
+tool	rank	metric	sample	value
+Gold standard	kingdom	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	phylum	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	class	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	order	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	family	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	genus	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	species	Bray-Curtis distance	SAMPLEID	0.0
+Gold standard	phylum	Shannon diversity	SAMPLEID	0.06495958032595278
+Gold standard	phylum	Shannon equitability	SAMPLEID	0.09371686439448035
+Gold standard	class	Shannon diversity	SAMPLEID	0.06495958032595278
+Gold standard	class	Shannon equitability	SAMPLEID	0.09371686439448035
+Gold standard	order	Shannon diversity	SAMPLEID	3.1159292011961237
+Gold standard	order	Shannon equitability	SAMPLEID	0.7706875314655628
+Gold standard	family	Shannon diversity	SAMPLEID	4.056726878835447
+Gold standard	family	Shannon equitability	SAMPLEID	0.836088535762409
+Gold standard	genus	Shannon diversity	SAMPLEID	4.369423573605271
+Gold standard	genus	Shannon equitability	SAMPLEID	0.833581544674291
+Gold standard	species	Shannon diversity	SAMPLEID	4.384983694637491
+Gold standard	species	Shannon equitability	SAMPLEID	0.831591894885701
+Gold standard	kingdom	True positives	SAMPLEID	1.0
+Gold standard	kingdom	False negatives	SAMPLEID	0.0
+Gold standard	kingdom	False positives	SAMPLEID	0.0
+Gold standard	kingdom	Completeness	SAMPLEID	1.0
+Gold standard	kingdom	Purity	SAMPLEID	1.0
+Gold standard	kingdom	F1 score	SAMPLEID	1.0
+Gold standard	kingdom	Jaccard index	SAMPLEID	1.0
+Gold standard	phylum	True positives	SAMPLEID	2.0
+Gold standard	phylum	False negatives	SAMPLEID	0.0
+Gold standard	phylum	False positives	SAMPLEID	0.0
+Gold standard	phylum	Completeness	SAMPLEID	1.0
+Gold standard	phylum	Purity	SAMPLEID	1.0
+Gold standard	phylum	F1 score	SAMPLEID	1.0
+Gold standard	phylum	Jaccard index	SAMPLEID	1.0
+Gold standard	class	True positives	SAMPLEID	2.0
+Gold standard	class	False negatives	SAMPLEID	0.0
+Gold standard	class	False positives	SAMPLEID	0.0
+Gold standard	class	Completeness	SAMPLEID	1.0
+Gold standard	class	Purity	SAMPLEID	1.0
+Gold standard	class	F1 score	SAMPLEID	1.0
+Gold standard	class	Jaccard index	SAMPLEID	1.0
+Gold standard	order	True positives	SAMPLEID	57.0
+Gold standard	order	False negatives	SAMPLEID	0.0
+Gold standard	order	False positives	SAMPLEID	0.0
+Gold standard	order	Completeness	SAMPLEID	1.0
+Gold standard	order	Purity	SAMPLEID	1.0
+Gold standard	order	F1 score	SAMPLEID	1.0
+Gold standard	order	Jaccard index	SAMPLEID	1.0
+Gold standard	family	True positives	SAMPLEID	128.0
+Gold standard	family	False negatives	SAMPLEID	0.0
+Gold standard	family	False positives	SAMPLEID	0.0
+Gold standard	family	Completeness	SAMPLEID	1.0
+Gold standard	family	Purity	SAMPLEID	1.0
+Gold standard	family	F1 score	SAMPLEID	1.0
+Gold standard	family	Jaccard index	SAMPLEID	1.0
+Gold standard	genus	True positives	SAMPLEID	189.0
+Gold standard	genus	False negatives	SAMPLEID	0.0
+Gold standard	genus	False positives	SAMPLEID	0.0
+Gold standard	genus	Completeness	SAMPLEID	1.0
+Gold standard	genus	Purity	SAMPLEID	1.0
+Gold standard	genus	F1 score	SAMPLEID	1.0
+Gold standard	genus	Jaccard index	SAMPLEID	1.0
+Gold standard	species	True positives	SAMPLEID	195.0
+Gold standard	species	False negatives	SAMPLEID	0.0
+Gold standard	species	False positives	SAMPLEID	0.0
+Gold standard	species	Completeness	SAMPLEID	1.0
+Gold standard	species	Purity	SAMPLEID	1.0
+Gold standard	species	F1 score	SAMPLEID	1.0
+Gold standard	species	Jaccard index	SAMPLEID	1.0
+Gold standard	kingdom	L1 norm error	SAMPLEID	0.0
+Gold standard	phylum	L1 norm error	SAMPLEID	0.0
+Gold standard	class	L1 norm error	SAMPLEID	0.0
+Gold standard	order	L1 norm error	SAMPLEID	0.0
+Gold standard	family	L1 norm error	SAMPLEID	0.0
+Gold standard	genus	L1 norm error	SAMPLEID	0.0
+Gold standard	species	L1 norm error	SAMPLEID	0.0
+Gold standard	na	Weighted UniFrac error	SAMPLEID	0.0
+Gold standard	na	Unweighted UniFrac error	SAMPLEID	0.0
+Gold standard	na	Weighted UniFrac (CAMI)	SAMPLEID	0.0
+Gold standard	na	Unweighted UniFrac (CAMI)	SAMPLEID	0.0
+Gold standard	phylum	Sum of abundances	SAMPLEID	1.0
+Gold standard	class	Sum of abundances	SAMPLEID	1.0
+Gold standard	order	Sum of abundances	SAMPLEID	0.9999999999999993
+Gold standard	family	Sum of abundances	SAMPLEID	0.9999999999999991
+Gold standard	genus	Sum of abundances	SAMPLEID	0.9999999999999993
+Gold standard	species	Sum of abundances	SAMPLEID	0.9999999999999991
+Gold standard	phylum	Taxon counts	SAMPLEID	2.0
+Gold standard	class	Taxon counts	SAMPLEID	2.0
+Gold standard	order	Taxon counts	SAMPLEID	57.0
+Gold standard	family	Taxon counts	SAMPLEID	128.0
+Gold standard	genus	Taxon counts	SAMPLEID	189.0
+Gold standard	species	Taxon counts	SAMPLEID	195.0
+marine5.biobox	kingdom	Bray-Curtis distance	SAMPLEID	0.0
+marine5.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.00015172597394633167
+marine5.biobox	class	Bray-Curtis distance	SAMPLEID	0.00015172597394633167
+marine5.biobox	order	Bray-Curtis distance	SAMPLEID	0.021633030491482956
+marine5.biobox	family	Bray-Curtis distance	SAMPLEID	0.041349818620710174
+marine5.biobox	genus	Bray-Curtis distance	SAMPLEID	0.05032711574033584
+marine5.biobox	species	Bray-Curtis distance	SAMPLEID	0.051173306071163
+marine5.biobox	phylum	Shannon diversity	SAMPLEID	0.06428925253831834
+marine5.biobox	phylum	Shannon equitability	SAMPLEID	0.09274978581949007
+marine5.biobox	class	Shannon diversity	SAMPLEID	0.06428925253831834
+marine5.biobox	class	Shannon equitability	SAMPLEID	0.09274978581949007
+marine5.biobox	order	Shannon diversity	SAMPLEID	3.105211198333016
+marine5.biobox	order	Shannon equitability	SAMPLEID	0.7897632012184232
+marine5.biobox	family	Shannon diversity	SAMPLEID	3.9941436240543506
+marine5.biobox	family	Shannon equitability	SAMPLEID	0.8357481512690302
+marine5.biobox	genus	Shannon diversity	SAMPLEID	4.264912757081613
+marine5.biobox	genus	Shannon equitability	SAMPLEID	0.8342963507846608
+marine5.biobox	species	Shannon diversity	SAMPLEID	4.272367514078096
+marine5.biobox	species	Shannon equitability	SAMPLEID	0.831879904642816
+marine5.biobox	kingdom	True positives	SAMPLEID	1.0
+marine5.biobox	kingdom	False negatives	SAMPLEID	0.0
+marine5.biobox	kingdom	False positives	SAMPLEID	0.0
+marine5.biobox	kingdom	Completeness	SAMPLEID	1.0
+marine5.biobox	kingdom	Purity	SAMPLEID	1.0
+marine5.biobox	kingdom	F1 score	SAMPLEID	1.0
+marine5.biobox	kingdom	Jaccard index	SAMPLEID	1.0
+marine5.biobox	phylum	True positives	SAMPLEID	2.0
+marine5.biobox	phylum	False negatives	SAMPLEID	0.0
+marine5.biobox	phylum	False positives	SAMPLEID	0.0
+marine5.biobox	phylum	Completeness	SAMPLEID	1.0
+marine5.biobox	phylum	Purity	SAMPLEID	1.0
+marine5.biobox	phylum	F1 score	SAMPLEID	1.0
+marine5.biobox	phylum	Jaccard index	SAMPLEID	1.0
+marine5.biobox	class	True positives	SAMPLEID	2.0
+marine5.biobox	class	False negatives	SAMPLEID	0.0
+marine5.biobox	class	False positives	SAMPLEID	0.0
+marine5.biobox	class	Completeness	SAMPLEID	1.0
+marine5.biobox	class	Purity	SAMPLEID	1.0
+marine5.biobox	class	F1 score	SAMPLEID	1.0
+marine5.biobox	class	Jaccard index	SAMPLEID	1.0
+marine5.biobox	order	True positives	SAMPLEID	51.0
+marine5.biobox	order	False negatives	SAMPLEID	6.0
+marine5.biobox	order	False positives	SAMPLEID	0.0
+marine5.biobox	order	Completeness	SAMPLEID	0.8947368421052632
+marine5.biobox	order	Purity	SAMPLEID	1.0
+marine5.biobox	order	F1 score	SAMPLEID	0.9444444444444444
+marine5.biobox	order	Jaccard index	SAMPLEID	0.8947368421052632
+marine5.biobox	family	True positives	SAMPLEID	119.0
+marine5.biobox	family	False negatives	SAMPLEID	9.0
+marine5.biobox	family	False positives	SAMPLEID	0.0
+marine5.biobox	family	Completeness	SAMPLEID	0.9296875
+marine5.biobox	family	Purity	SAMPLEID	1.0
+marine5.biobox	family	F1 score	SAMPLEID	0.9635627530364372
+marine5.biobox	family	Jaccard index	SAMPLEID	0.9296875
+marine5.biobox	genus	True positives	SAMPLEID	166.0
+marine5.biobox	genus	False negatives	SAMPLEID	23.0
+marine5.biobox	genus	False positives	SAMPLEID	0.0
+marine5.biobox	genus	Completeness	SAMPLEID	0.8783068783068783
+marine5.biobox	genus	Purity	SAMPLEID	1.0
+marine5.biobox	genus	F1 score	SAMPLEID	0.9352112676056338
+marine5.biobox	genus	Jaccard index	SAMPLEID	0.8783068783068783
+marine5.biobox	species	True positives	SAMPLEID	169.0
+marine5.biobox	species	False negatives	SAMPLEID	26.0
+marine5.biobox	species	False positives	SAMPLEID	1.0
+marine5.biobox	species	Completeness	SAMPLEID	0.8666666666666667
+marine5.biobox	species	Purity	SAMPLEID	0.9941176470588236
+marine5.biobox	species	F1 score	SAMPLEID	0.9260273972602739
+marine5.biobox	species	Jaccard index	SAMPLEID	0.8622448979591837
+marine5.biobox	kingdom	L1 norm error	SAMPLEID	0.0
+marine5.biobox	phylum	L1 norm error	SAMPLEID	0.0003034519478926634
+marine5.biobox	class	L1 norm error	SAMPLEID	0.0003034519478926634
+marine5.biobox	order	L1 norm error	SAMPLEID	0.04326606098296594
+marine5.biobox	family	L1 norm error	SAMPLEID	0.0819267937103915
+marine5.biobox	genus	L1 norm error	SAMPLEID	0.09910142389831053
+marine5.biobox	species	L1 norm error	SAMPLEID	0.10065895822788035
+marine5.biobox	na	Weighted UniFrac error	SAMPLEID	0.00204230270193345
+marine5.biobox	na	Unweighted UniFrac error	SAMPLEID	0.07590769163591903
+marine5.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	0.3255601407153345
+marine5.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	161.0
+marine5.biobox	phylum	Sum of abundances	SAMPLEID	1.0000000000000002
+marine5.biobox	class	Sum of abundances	SAMPLEID	1.0000000000000002
+marine5.biobox	order	Sum of abundances	SAMPLEID	1.0000000000000007
+marine5.biobox	family	Sum of abundances	SAMPLEID	0.9813096270598447
+marine5.biobox	genus	Sum of abundances	SAMPLEID	0.969145706851692
+marine5.biobox	species	Sum of abundances	SAMPLEID	0.9670208152645279
+marine5.biobox	phylum	Taxon counts	SAMPLEID	2.0
+marine5.biobox	class	Taxon counts	SAMPLEID	2.0
+marine5.biobox	order	Taxon counts	SAMPLEID	51.0
+marine5.biobox	family	Taxon counts	SAMPLEID	119.0
+marine5.biobox	genus	Taxon counts	SAMPLEID	166.0
+marine5.biobox	species	Taxon counts	SAMPLEID	170.0

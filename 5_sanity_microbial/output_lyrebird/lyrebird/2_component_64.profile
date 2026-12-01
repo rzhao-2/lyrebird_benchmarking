@@ -1,2 +1,4 @@
 sample	coverage	taxonomy
-2_component_64.1	7.18	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_209_of_Caudoviricetes; f__Peduoviridae; g__Longwoodvirus; s__Vibrio_phage_VPUSM_8
+2_component_64.1	0.26	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+2_component_64.1	2.12	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_22_of_Caudoviricetes; f__novel_family_10_of_novel_order_22_of_Caudoviricetes; g__novel_genus_0_of_novel_subfamily_2_of_novel_family_10_of_novel_order_22_of_Caudoviricetes
+2_component_64.1	8.15	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_22_of_Caudoviricetes; f__novel_family_10_of_novel_order_22_of_Caudoviricetes; g__novel_genus_0_of_novel_subfamily_2_of_novel_family_10_of_novel_order_22_of_Caudoviricetes; s__Vibrio_phage_PWH3a-P1

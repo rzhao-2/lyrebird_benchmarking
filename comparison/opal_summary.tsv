@@ -1,0 +1,246 @@
+benchmark	rank	metric	n	baseline_mean	new_mean	n_better	n_worse	delta
+1_sanity_10x	kingdom	Bray-Curtis distance	10	0.0	0.0	0	0	0.0
+1_sanity_10x	phylum	Bray-Curtis distance	10	0.0	0.0	0	0	0.0
+1_sanity_10x	class	Bray-Curtis distance	10	0.0	0.0	0	0	0.0
+1_sanity_10x	order	Bray-Curtis distance	10	0.06355395758597664	0.020877014526056798	5	3	-0.04267694305991984
+1_sanity_10x	family	Bray-Curtis distance	10	0.06850720569374852	0.022573905192252226	7	2	-0.04593330050149629
+1_sanity_10x	genus	Bray-Curtis distance	10	0.08961436282225607	0.031306366742386016	8	2	-0.058307996079870056
+1_sanity_10x	species	Bray-Curtis distance	10	0.12816380415583253	0.04920215531510004	8	2	-0.07896164884073249
+1_sanity_10x	kingdom	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	phylum	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	class	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	order	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	family	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	genus	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	species	Completeness	10	1.0	1.0	0	0	0.0
+1_sanity_10x	kingdom	F1 score	10	1.0	1.0	0	0	0.0
+1_sanity_10x	phylum	F1 score	10	1.0	1.0	0	0	0.0
+1_sanity_10x	class	F1 score	10	1.0	1.0	0	0	0.0
+1_sanity_10x	order	F1 score	10	1.0	1.0	0	0	0.0
+1_sanity_10x	family	F1 score	10	1.0	1.0	0	0	0.0
+1_sanity_10x	genus	F1 score	10	0.9800000000000001	1.0	1	0	0.019999999999999907
+1_sanity_10x	species	F1 score	10	0.8800000000000001	1.0	4	0	0.11999999999999988
+1_sanity_10x	kingdom	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	phylum	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	class	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	order	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	family	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	genus	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	species	False negatives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	kingdom	False positives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	phylum	False positives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	class	False positives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	order	False positives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	family	False positives	10	0.0	0.0	0	0	0.0
+1_sanity_10x	genus	False positives	10	0.1	0.0	1	0	-0.1
+1_sanity_10x	species	False positives	10	0.7	0.0	4	0	-0.7
+1_sanity_10x	kingdom	L1 norm error	10	0.0	0.0	0	0	0.0
+1_sanity_10x	phylum	L1 norm error	10	0.0	0.0	0	0	0.0
+1_sanity_10x	class	L1 norm error	10	0.0	0.0	0	0	0.0
+1_sanity_10x	order	L1 norm error	10	0.1259862489783312	0.04066515407936748	5	3	-0.08532109489896371
+1_sanity_10x	family	L1 norm error	10	0.13444083368915635	0.04396393055614685	7	2	-0.0904769031330095
+1_sanity_10x	genus	L1 norm error	10	0.17622740431591222	0.05991849426992901	8	2	-0.1163089100459832
+1_sanity_10x	species	L1 norm error	10	0.2525509579924152	0.0911183161181398	8	2	-0.16143264187427542
+1_sanity_10x	kingdom	Purity	10	1.0	1.0	0	0	0.0
+1_sanity_10x	phylum	Purity	10	1.0	1.0	0	0	0.0
+1_sanity_10x	class	Purity	10	1.0	1.0	0	0	0.0
+1_sanity_10x	order	Purity	10	1.0	1.0	0	0	0.0
+1_sanity_10x	family	Purity	10	1.0	1.0	0	0	0.0
+1_sanity_10x	genus	Purity	10	0.9666666666666666	1.0	1	0	0.03333333333333344
+1_sanity_10x	species	Purity	10	0.8166666666666667	1.0	4	0	0.18333333333333335
+2_known_strains_toy	kingdom	Bray-Curtis distance	10	0.0	0.0	0	0	0.0
+2_known_strains_toy	phylum	Bray-Curtis distance	10	0.00033077987416788653	0.00003350612901968738	2	1	-0.00029727374514819914
+2_known_strains_toy	class	Bray-Curtis distance	10	0.00033077987416788653	0.00003350612901968738	2	1	-0.00029727374514819914
+2_known_strains_toy	order	Bray-Curtis distance	10	0.08585743030174982	0.016170746503177163	10	0	-0.06968668379857265
+2_known_strains_toy	family	Bray-Curtis distance	10	0.10385793805403876	0.02236221169815757	10	0	-0.08149572635588119
+2_known_strains_toy	genus	Bray-Curtis distance	10	0.11055791790913842	0.0238375132700051	10	0	-0.08672040463913333
+2_known_strains_toy	species	Bray-Curtis distance	10	0.11329652926325662	0.0237394144980459	10	0	-0.08955711476521072
+2_known_strains_toy	kingdom	Completeness	10	1.0	1.0	0	0	0.0
+2_known_strains_toy	phylum	Completeness	10	0.9	0.95	1	0	0.04999999999999993
+2_known_strains_toy	class	Completeness	10	0.9	0.95	1	0	0.04999999999999993
+2_known_strains_toy	order	Completeness	10	0.8531295464346698	0.9497178943761551	10	0	0.0965883479414853
+2_known_strains_toy	family	Completeness	10	0.8156053632140241	0.937112759975483	10	0	0.12150739676145894
+2_known_strains_toy	genus	Completeness	10	0.7911109616775187	0.9209034494548002	10	0	0.12979248777728147
+2_known_strains_toy	species	Completeness	10	0.7542730400633724	0.9200497594326558	10	0	0.1657767193692834
+2_known_strains_toy	kingdom	F1 score	10	1.0	1.0	0	0	0.0
+2_known_strains_toy	phylum	F1 score	10	0.9333333333333333	0.9666666666666666	1	0	0.033333333333333215
+2_known_strains_toy	class	F1 score	10	0.9333333333333333	0.9666666666666666	1	0	0.033333333333333215
+2_known_strains_toy	order	F1 score	10	0.9182088900040959	0.9730059405181389	10	0	0.054797050514043044
+2_known_strains_toy	family	F1 score	10	0.8964419887780745	0.9652080142086594	10	0	0.06876602543058496
+2_known_strains_toy	genus	F1 score	10	0.8787969502116552	0.9557671627142932	10	0	0.07697021250263802
+2_known_strains_toy	species	F1 score	10	0.8523132338819114	0.956755810860634	10	0	0.10444257697872261
+2_known_strains_toy	kingdom	False negatives	10	0.0	0.0	0	0	0.0
+2_known_strains_toy	phylum	False negatives	10	0.2	0.1	1	0	-0.1
+2_known_strains_toy	class	False negatives	10	0.2	0.1	1	0	-0.1
+2_known_strains_toy	order	False negatives	10	7.5	2.5	10	0	-5.0
+2_known_strains_toy	family	False negatives	10	22.1	7.3	10	0	-14.8
+2_known_strains_toy	genus	False negatives	10	34.6	13.0	10	0	-21.6
+2_known_strains_toy	species	False negatives	10	41.2	13.4	10	0	-27.800000000000004
+2_known_strains_toy	kingdom	False positives	10	0.0	0.0	0	0	0.0
+2_known_strains_toy	phylum	False positives	10	0.0	0.0	0	0	0.0
+2_known_strains_toy	class	False positives	10	0.0	0.0	0	0	0.0
+2_known_strains_toy	order	False positives	10	0.1	0.1	0	0	0.0
+2_known_strains_toy	family	False positives	10	0.2	0.4	0	1	0.2
+2_known_strains_toy	genus	False positives	10	1.2	0.9	4	3	-0.29999999999999993
+2_known_strains_toy	species	False positives	10	2.4	0.4	7	0	-2.0
+2_known_strains_toy	kingdom	L1 norm error	10	0.0	0.0	0	0	0.0
+2_known_strains_toy	phylum	L1 norm error	10	0.0006601263319370686	0.00006701225803937475	2	1	-0.0005931140738976938
+2_known_strains_toy	class	L1 norm error	10	0.0006601263319370686	0.00006701225803937475	2	1	-0.0005931140738976938
+2_known_strains_toy	order	L1 norm error	10	0.17166936675061267	0.032341493006354326	10	0	-0.13932787374425834
+2_known_strains_toy	family	L1 norm error	10	0.20726961585847894	0.044474519720912514	10	0	-0.16279509613756643
+2_known_strains_toy	genus	L1 norm error	10	0.2194898730819003	0.0471873666798791	10	0	-0.1723025064020212
+2_known_strains_toy	species	L1 norm error	10	0.22140173063587992	0.046897400451223245	10	0	-0.17450433018465666
+2_known_strains_toy	kingdom	Purity	10	1.0	1.0	0	0	0.0
+2_known_strains_toy	phylum	Purity	10	1.0	1.0	0	0	0.0
+2_known_strains_toy	class	Purity	10	1.0	1.0	0	0	0.0
+2_known_strains_toy	order	Purity	10	0.9980392156862745	0.998076923076923	1	0	0.00003770739064845596
+2_known_strains_toy	family	Purity	10	0.9969771607702642	0.9952678722325503	1	1	-0.0017092885377139044
+2_known_strains_toy	genus	Purity	10	0.9900983789593883	0.993697344484222	7	3	0.0035989655248336305
+2_known_strains_toy	species	Purity	10	0.9820893755738987	0.9969117647058823	9	0	0.014822389131983527
+3_known_strains_marine	kingdom	Bray-Curtis distance	9	0.0	0.0	0	0	0.0
+3_known_strains_marine	phylum	Bray-Curtis distance	9	0.0003820573117537068	0.00008845791440504947	5	0	-0.00029359939734865736
+3_known_strains_marine	class	Bray-Curtis distance	9	0.0003820573117537068	0.00008845791440504947	5	0	-0.00029359939734865736
+3_known_strains_marine	order	Bray-Curtis distance	9	0.08067872546634774	0.015421509908686022	9	0	-0.06525721555766173
+3_known_strains_marine	family	Bray-Curtis distance	9	0.11845643470658615	0.028466670746077973	9	0	-0.08998976396050817
+3_known_strains_marine	genus	Bray-Curtis distance	9	0.13623531936788846	0.03380735334536145	9	0	-0.10242796602252702
+3_known_strains_marine	species	Bray-Curtis distance	9	0.14113267819054848	0.03392311499938083	9	0	-0.10720956319116764
+3_known_strains_marine	kingdom	Completeness	9	1.0	1.0	0	0	0.0
+3_known_strains_marine	phylum	Completeness	9	0.9444444444444444	1.0	1	0	0.05555555555555558
+3_known_strains_marine	class	Completeness	9	0.9444444444444444	1.0	1	0	0.05555555555555558
+3_known_strains_marine	order	Completeness	9	0.934704984841968	1.0	9	0	0.06529501515803204
+3_known_strains_marine	family	Completeness	9	0.940254738131509	1.0	9	0	0.05974526186849105
+3_known_strains_marine	genus	Completeness	9	0.9413347379117618	1.0	9	0	0.05866526208823819
+3_known_strains_marine	species	Completeness	9	0.9223028929434344	1.0	9	0	0.07769710705656563
+3_known_strains_marine	kingdom	F1 score	9	1.0	1.0	0	0	0.0
+3_known_strains_marine	phylum	F1 score	9	0.9629629629629629	1.0	1	0	0.03703703703703709
+3_known_strains_marine	class	F1 score	9	0.9629629629629629	1.0	1	0	0.03703703703703709
+3_known_strains_marine	order	F1 score	9	0.9652471068825825	1.0	9	0	0.03475289311741747
+3_known_strains_marine	family	F1 score	9	0.9683735318912401	0.9996187839010613	9	0	0.0312452520098212
+3_known_strains_marine	genus	F1 score	9	0.9648366005987743	0.9984467337969638	9	0	0.03361013319818951
+3_known_strains_marine	species	F1 score	9	0.9476016819024723	1.0	9	0	0.05239831809752771
+3_known_strains_marine	kingdom	False negatives	9	0.0	0.0	0	0	0.0
+3_known_strains_marine	phylum	False negatives	9	0.1111111111111111	0.0	1	0	-0.1111111111111111
+3_known_strains_marine	class	False negatives	9	0.1111111111111111	0.0	1	0	-0.1111111111111111
+3_known_strains_marine	order	False negatives	9	5.222222222222222	0.0	9	0	-5.222222222222222
+3_known_strains_marine	family	False negatives	9	16.22222222222222	0.0	9	0	-16.22222222222222
+3_known_strains_marine	genus	False negatives	9	26.0	0.0	9	0	-26.0
+3_known_strains_marine	species	False negatives	9	35.44444444444444	0.0	9	0	-35.44444444444444
+3_known_strains_marine	kingdom	False positives	9	0.0	0.0	0	0	0.0
+3_known_strains_marine	phylum	False positives	9	0.0	0.0	0	0	0.0
+3_known_strains_marine	class	False positives	9	0.0	0.0	0	0	0.0
+3_known_strains_marine	order	False positives	9	0.1111111111111111	0.0	1	0	-0.1111111111111111
+3_known_strains_marine	family	False positives	9	0.4444444444444444	0.2222222222222222	2	0	-0.2222222222222222
+3_known_strains_marine	genus	False positives	9	4.333333333333333	1.3333333333333333	9	0	-3.0
+3_known_strains_marine	species	False positives	9	11.11111111111111	0.0	9	0	-11.11111111111111
+3_known_strains_marine	kingdom	L1 norm error	9	0.0	0.0	0	0	0.0
+3_known_strains_marine	phylum	L1 norm error	9	0.0007641146235074137	0.00017691582881009893	5	0	-0.0005871987946973147
+3_known_strains_marine	class	L1 norm error	9	0.0007641146235074137	0.00017691582881009893	5	0	-0.0005871987946973147
+3_known_strains_marine	order	L1 norm error	9	0.1613574509326955	0.030843019817372044	9	0	-0.13051443111532346
+3_known_strains_marine	family	L1 norm error	9	0.23641243990239375	0.056618845353149067	9	0	-0.17979359454924468
+3_known_strains_marine	genus	L1 norm error	9	0.2699436462093395	0.06683428064908149	9	0	-0.20310936556025805
+3_known_strains_marine	species	L1 norm error	9	0.27332680050541486	0.0669057850265824	9	0	-0.20642101547883246
+3_known_strains_marine	kingdom	Purity	9	1.0	1.0	0	0	0.0
+3_known_strains_marine	phylum	Purity	9	1.0	1.0	0	0	0.0
+3_known_strains_marine	class	Purity	9	1.0	1.0	0	0	0.0
+3_known_strains_marine	order	Purity	9	0.9986449864498645	1.0	1	0	0.0013550135501354532
+3_known_strains_marine	family	Purity	9	0.9983680960243461	0.9992388758782202	3	0	0.0008707798538741818
+3_known_strains_marine	genus	Purity	9	0.9896230163273584	0.9969004105129008	9	0	0.007277394185542407
+3_known_strains_marine	species	Purity	9	0.9744436471337359	1.0	9	0	0.02555635286626412
+4_known_species_marine	kingdom	Bray-Curtis distance	10	0.0	0.0	0	0	0.0
+4_known_species_marine	phylum	Bray-Curtis distance	10	0.0002691615538020734	0.00039601362990489394	1	3	0.00012685207610282055
+4_known_species_marine	class	Bray-Curtis distance	10	0.0002691615538020734	0.00039601362990489394	1	3	0.00012685207610282055
+4_known_species_marine	order	Bray-Curtis distance	10	0.09769278814730377	0.048023931712891973	10	0	-0.049668856434411796
+4_known_species_marine	family	Bray-Curtis distance	10	0.13975281713228166	0.07047490064438804	10	0	-0.06927791648789362
+4_known_species_marine	genus	Bray-Curtis distance	10	0.1739285986611972	0.08360412756426043	10	0	-0.09032447109693677
+4_known_species_marine	species	Bray-Curtis distance	10	0.2781181138089652	0.12606550625300839	10	0	-0.1520526075559568
+4_known_species_marine	kingdom	Completeness	10	1.0	1.0	0	0	0.0
+4_known_species_marine	phylum	Completeness	10	1.0	1.0	0	0	0.0
+4_known_species_marine	class	Completeness	10	1.0	1.0	0	0	0.0
+4_known_species_marine	order	Completeness	10	0.8876349853561631	0.9406134024733982	10	0	0.052978417117235055
+4_known_species_marine	family	Completeness	10	0.9042844438653906	0.9655439995467214	10	0	0.06125955568133079
+4_known_species_marine	genus	Completeness	10	0.8888021362625642	0.9699556916784561	10	0	0.08115355541589186
+4_known_species_marine	species	Completeness	10	0.7678481025259185	0.9065024684579004	10	0	0.13865436593198188
+4_known_species_marine	kingdom	F1 score	10	1.0	1.0	0	0	0.0
+4_known_species_marine	phylum	F1 score	10	1.0	0.9666666666666666	0	1	-0.03333333333333344
+4_known_species_marine	class	F1 score	10	1.0	0.9666666666666666	0	1	-0.03333333333333344
+4_known_species_marine	order	F1 score	10	0.9387673781584056	0.9667370522734939	10	0	0.027969674115088328
+4_known_species_marine	family	F1 score	10	0.9438853222017116	0.977858605037277	10	0	0.03397328283556533
+4_known_species_marine	genus	F1 score	10	0.9123164711315654	0.965875025654304	10	0	0.05355855452273861
+4_known_species_marine	species	F1 score	10	0.7862613557598003	0.9062777511463599	10	0	0.12001639538655962
+4_known_species_marine	kingdom	False negatives	10	0.0	0.0	0	0	0.0
+4_known_species_marine	phylum	False negatives	10	0.0	0.0	0	0	0.0
+4_known_species_marine	class	False negatives	10	0.0	0.0	0	0	0.0
+4_known_species_marine	order	False negatives	10	8.9	4.7	10	0	-4.2
+4_known_species_marine	family	False negatives	10	25.0	8.9	10	0	-16.1
+4_known_species_marine	genus	False negatives	10	49.5	13.2	10	0	-36.3
+4_known_species_marine	species	False negatives	10	109.4	43.9	10	0	-65.5
+4_known_species_marine	kingdom	False positives	10	0.0	0.0	0	0	0.0
+4_known_species_marine	phylum	False positives	10	0.0	0.1	0	1	0.1
+4_known_species_marine	class	False positives	10	0.0	0.1	0	1	0.1
+4_known_species_marine	order	False positives	10	0.2	0.4	0	2	0.2
+4_known_species_marine	family	False positives	10	3.0	2.4	5	2	-0.6000000000000001
+4_known_species_marine	genus	False positives	10	26.2	17.1	10	0	-9.099999999999998
+4_known_species_marine	species	False positives	10	87.0	44.6	10	0	-42.4
+4_known_species_marine	kingdom	L1 norm error	10	0.0	0.0	0	0	0.0
+4_known_species_marine	phylum	L1 norm error	10	0.0005383231076041468	0.000791316224490855	1	3	0.0002529931168867082
+4_known_species_marine	class	L1 norm error	10	0.0005383231076041468	0.000791316224490855	1	3	0.0002529931168867082
+4_known_species_marine	order	L1 norm error	10	0.19538557629460757	0.09603042072689202	10	0	-0.09935515556771554
+4_known_species_marine	family	L1 norm error	10	0.2788267398473201	0.14044031155025444	10	0	-0.13838642829706566
+4_known_species_marine	genus	L1 norm error	10	0.34256223966692506	0.16507321778758652	10	0	-0.17748902187933854
+4_known_species_marine	species	L1 norm error	10	0.5248419830682899	0.24266829145191732	10	0	-0.28217369161637257
+4_known_species_marine	kingdom	Purity	10	1.0	1.0	0	0	0.0
+4_known_species_marine	phylum	Purity	10	1.0	0.95	0	1	-0.050000000000000044
+4_known_species_marine	class	Purity	10	1.0	0.95	0	1	-0.050000000000000044
+4_known_species_marine	order	Purity	10	0.9971101871101871	0.994658585685929	2	2	-0.002451601424258043
+4_known_species_marine	family	Purity	10	0.9873010929494637	0.9905514262391002	8	2	0.003250333289636531
+4_known_species_marine	genus	Purity	10	0.9372714417878472	0.9619016246817973	10	0	0.024630182893950137
+4_known_species_marine	species	Purity	10	0.8058597874944466	0.9061300120235115	10	0	0.10027022452906487
+5_sanity_microbial	kingdom	Bray-Curtis distance	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	phylum	Bray-Curtis distance	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	class	Bray-Curtis distance	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	order	Bray-Curtis distance	100	0.49760103266489397	0.4911636731679591	51	9	-0.006437359496934858
+5_sanity_microbial	family	Bray-Curtis distance	100	0.49567521391459046	0.4885182478506775	54	12	-0.007156966063912973
+5_sanity_microbial	genus	Bray-Curtis distance	100	0.4922400627319334	0.48591574696726725	49	20	-0.006324315764666133
+5_sanity_microbial	species	Bray-Curtis distance	100	0.48866519459412266	0.48410577437055624	46	25	-0.004559420223566424
+5_sanity_microbial	kingdom	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	phylum	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	class	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	order	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	family	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	genus	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	species	Completeness	100	0.5	0.5	0	0	0.0
+5_sanity_microbial	kingdom	F1 score	100	0.6666666666666665	0.6666666666666665	0	0	0.0
+5_sanity_microbial	phylum	F1 score	100	0.6666666666666665	0.6666666666666665	0	0	0.0
+5_sanity_microbial	class	F1 score	100	0.6666666666666665	0.6666666666666665	0	0	0.0
+5_sanity_microbial	order	F1 score	100	0.665	0.665	1	1	0.0
+5_sanity_microbial	family	F1 score	100	0.6633333333333333	0.665	1	0	0.0016666666666667052
+5_sanity_microbial	genus	F1 score	100	0.6606666666666666	0.6633333333333333	3	1	0.002666666666666706
+5_sanity_microbial	species	F1 score	100	0.6616666666666666	0.6666666666666665	3	0	0.004999999999999893
+5_sanity_microbial	kingdom	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	phylum	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	class	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	order	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	family	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	genus	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	species	False negatives	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	kingdom	False positives	100	0.0	0.0	0	0	0.0
+5_sanity_microbial	phylum	False positives	100	0.0	0.0	0	0	0.0
+5_sanity_microbial	class	False positives	100	0.0	0.0	0	0	0.0
+5_sanity_microbial	order	False positives	100	0.01	0.01	1	1	0.0
+5_sanity_microbial	family	False positives	100	0.02	0.01	1	0	-0.01
+5_sanity_microbial	genus	False positives	100	0.04	0.02	3	1	-0.02
+5_sanity_microbial	species	False positives	100	0.03	0.0	3	0	-0.03
+5_sanity_microbial	kingdom	L1 norm error	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	phylum	L1 norm error	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	class	L1 norm error	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	order	L1 norm error	100	0.9908533776691177	0.9661081499689489	51	9	-0.024745227700168848
+5_sanity_microbial	family	L1 norm error	100	0.9834725182513917	0.9563851927170132	54	12	-0.027087325534378537
+5_sanity_microbial	genus	L1 norm error	100	0.9709553341563918	0.9471913196810037	49	20	-0.023764014475388118
+5_sanity_microbial	species	L1 norm error	100	0.9578069700595694	0.9407302867550671	46	25	-0.017076683304502294
+5_sanity_microbial	kingdom	Purity	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	phylum	Purity	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	class	Purity	100	1.0	1.0	0	0	0.0
+5_sanity_microbial	order	Purity	100	0.995	0.995	1	1	0.0
+5_sanity_microbial	family	Purity	100	0.99	0.995	1	0	0.0050000000000000044
+5_sanity_microbial	genus	Purity	100	0.9833333333333333	0.99	3	1	0.00666666666666671
+5_sanity_microbial	species	Purity	100	0.985	1.0	3	0	0.015000000000000013

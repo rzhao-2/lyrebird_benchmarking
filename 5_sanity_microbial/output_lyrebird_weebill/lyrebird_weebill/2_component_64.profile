@@ -1,0 +1,3 @@
+sample	coverage	taxonomy
+2_component_64.1	0.4	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+2_component_64.1	9.98	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_22_of_Caudoviricetes; f__novel_family_10_of_novel_order_22_of_Caudoviricetes; g__novel_genus_0_of_novel_subfamily_2_of_novel_family_10_of_novel_order_22_of_Caudoviricetes; s__Vibrio_phage_PWH3a-P1

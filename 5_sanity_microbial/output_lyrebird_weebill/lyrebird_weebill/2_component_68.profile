@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_68.1	9.67	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_79_of_Caudoviricetes; f__novel_family_6_of_novel_order_79_of_Caudoviricetes; g__Rockefellervirus; s__Rockefellervirus_IME134801

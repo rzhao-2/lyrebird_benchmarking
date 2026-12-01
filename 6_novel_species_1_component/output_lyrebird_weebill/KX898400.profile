@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+KX898400.1	9.86	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_273_of_Caudoviricetes; f__novel_family_2_of_novel_order_273_of_Caudoviricetes; g__Nipunavirus; s__Pseudomonas_phage_JG054

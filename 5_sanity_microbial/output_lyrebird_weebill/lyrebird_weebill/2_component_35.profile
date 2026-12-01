@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_35.1	10.03	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_79_of_Caudoviricetes; f__novel_family_6_of_novel_order_79_of_Caudoviricetes; g__Dubowvirus; s__Dubowvirus_dv85

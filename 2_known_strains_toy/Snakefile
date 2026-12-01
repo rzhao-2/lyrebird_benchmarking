@@ -46,12 +46,29 @@ viral_metadata = '../viral_metadata_reconstructed.tsv'
 # singlem_metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/new_metapkg_2/metapackage/vogdb211.v0.6.2024_04_24.smpkg/"
 # singlem_metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/new_metapkg_2/metapackage/vogdb211.v0.6.2024_05_13.smpkg"
 # singlem_metapackage = "/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.2/metapackage/phrog4.1_v0.2.2024_11_7.smpkg/"
-singlem_metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.3/metapackage/lyrebird_v0.3.1_phrog_v4.1_20250720.smpkg"
+singlem_metapackage = config.get("lyrebird_metapackage", "/mnt/hpccs01/work/microbiome/db/singlem/lyrebird_v0.3.1_phrog_v4.1_metapackage_20250720.smpkg.zb")
+
+# Lyrebird versions that can be benchmarked side by side. Each is a "tool" whose
+# outputs go in output_<tool>/. Choose which to run with
+#   --config lyrebird_tools=lyrebird,lyrebird_weebill
+LYREBIRD_TOOLS = str(config.get("lyrebird_tools", "lyrebird")).split(",")
+LYREBIRD_WEEBILL_REPO = config.get("lyrebird_weebill_repo", "/scratch/microbiome/woodcrob/non_sensitive/scratch/singlem_lyrebird_weebill")
+LYREBIRD_COMMANDS = {
+    "lyrebird": pixi("lyrebird") + "lyrebird",  # singlem 0.19.0
+    "lyrebird_weebill": f"pixi run --frozen --manifest-path {LYREBIRD_WEEBILL_REPO}/pixi.toml -e typical lyrebird",  # singlem lyrebird_weebill branch
+}
+LYREBIRD_METAPACKAGES = {
+    "lyrebird": singlem_metapackage,
+    "lyrebird_weebill": config.get("lyrebird_weebill_metapackage", "/scratch/microbiome/woodcrob/non_sensitive/scratch/lyrebird_v0.4.0_phrag4.1_weebill_20261130.smpkg"),
+}
+
 # metapackage = '/work/microbiome/msingle/mess/163_S3.1.1_metapackage/output_dir/metapackage/S3.1.1.GTDB_r207.metapackage_20240302.smpkg'
 # singlem_metapackage_local = join(output_dirs_dict['singlem'], 'data', os.path.basename(singlem_metapackage))
 
 #####################################################################
 
+
+tools = LYREBIRD_TOOLS
 
 rule all:
     input:
@@ -109,22 +126,26 @@ rule opal:
 ###############################################################################################
 #########
 ######### tool-specific rules - singlem first
-rule singlem_run_to_profile:
+rule lyrebird_run_to_profile:
+    wildcard_constraints:
+        tool="|".join(LYREBIRD_COMMANDS.keys()),
     input:
         r1=fastq_dir + "/{sample}.1.fq.gz",
         r2=fastq_dir + "/{sample}.2.fq.gz",
-        db=singlem_metapackage,
+        db=lambda wc: LYREBIRD_METAPACKAGES[wc.tool],
     benchmark:
-        benchmark_dir + "/lyrebird/{sample}-"+str(num_threads)+"threads.benchmark"
+        benchmark_dir + "/{tool}/{sample}-"+str(num_threads)+"threads.benchmark"
     output:
-        report=output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.profile",
-        otu_table = output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.otu_table",
-        done=touch(output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.profile.done")
+        report=output_prefix + "{tool}/{tool}/{sample}.profile",
+        otu_table = output_prefix + "{tool}/{tool}/{sample}.otu_table",
+        done=touch(output_prefix + "{tool}/{tool}/{sample}.profile.done")
     threads:
         num_threads
     resources:
         mem_mb=8*1024,
     log:
-        output_dirs_dict['lyrebird'] + "/logs/lyrebird/{sample}.log"
+        output_prefix + "{tool}/logs/{tool}/{sample}.log"
+    params:
+        lyrebird=lambda wc: LYREBIRD_COMMANDS[wc.tool],
     shell:
-        pixi('lyrebird') + "lyrebird pipe --threads {threads} -1 {input.r1} -2 {input.r2} -p {output.report} --otu-table {output.otu_table} --metapackage {input.db} &> {log}"
+        "{params.lyrebird} pipe --threads {threads} -1 {input.r1} -2 {input.r2} -p {output.report} --otu-table {output.otu_table} --metapackage {input.db} &> {log}"

@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_83.1	9.99	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_273_of_Caudoviricetes; f__novel_family_2_of_novel_order_273_of_Caudoviricetes; g__Nipunavirus; s__Nipunavirus_PaMx25

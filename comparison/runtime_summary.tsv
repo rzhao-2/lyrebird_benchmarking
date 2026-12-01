@@ -1,0 +1,13 @@
+benchmark	tool	n	mean_s	median_s	mean_max_rss_mb	max_max_rss_mb
+1_sanity_10x	lyrebird	10	54.763	57.87	568.221	595.29
+1_sanity_10x	lyrebird_weebill	10	41.175	43.815	1824.098	3375.73
+2_known_strains_toy	lyrebird	10	396.054	394.865	921.415	1277.37
+2_known_strains_toy	lyrebird_weebill	10	500.90299999999996	494.27	1040.705	1417.48
+3_known_strains_marine	lyrebird	9	618.6044444444444	620.16	1041.8077777777778	1140.68
+3_known_strains_marine	lyrebird_weebill	10	744.649	763.045	1144.586	1238.18
+4_known_species_marine	lyrebird	10	486.088	492.12	1016.8789999999999	1066.01
+4_known_species_marine	lyrebird_weebill	10	650.51	647.3199999999999	1130.72	1175.84
+5_sanity_microbial	lyrebird	100	116.4394	117.82	760.5078	1091.43
+5_sanity_microbial	lyrebird_weebill	100	166.9709	163.66	931.6893000000001	1293.14
+6_novel_species_1_component	lyrebird	100	35.6779	34.004999999999995	568.3638	596.85
+6_novel_species_1_component	lyrebird_weebill	100	41.53810000000001	40.485	1347.0129000000002	3196.06

@@ -1,0 +1,3 @@
+sample	coverage	taxonomy
+ON191532.1	0.27	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+ON191532.1	10.09	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_47_of_Caudoviricetes; f__novel_family_15_of_novel_order_47_of_Caudoviricetes; g__novel_genus_0_of_novel_subfamily_0_of_novel_family_15_of_novel_order_47_of_Caudoviricetes||novel_family_46_of_novel_order_45_of_Caudoviricetes; s__Rhodococcus_phage_Mbo4

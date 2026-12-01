@@ -1,4 +1,5 @@
 import os
+import sys
 import logging
 from os.path import join
 import csv
@@ -10,7 +11,7 @@ csv.field_size_limit(sys.maxsize)
 
 viral_reps = set()
 
-with open("/home/n10927662/rossenzhao/lyrebird-benchmarking/5_sanity_microbial/viral_rep_paths.tsv") as r:
+with open(snakemake.input.viral_rep_paths) as r:
     for line in r:
         viral_reps.add(line.split('\t')[0])
 

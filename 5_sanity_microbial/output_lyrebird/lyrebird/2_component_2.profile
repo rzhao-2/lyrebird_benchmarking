@@ -1,2 +1,5 @@
 sample	coverage	taxonomy
-2_component_2.1	7.78	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_228_of_Caudoviricetes; f__novel_family_0_of_novel_order_228_of_Caudoviricetes; g__Poindextervirus|Shapirovirus; s__Shapirovirus_swift
+2_component_2.1	0.39	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+2_component_2.1	0.11	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_48_of_Caudoviricetes; f__novel_family_23_of_novel_order_48_of_Caudoviricetes
+2_component_2.1	0.95	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_48_of_Caudoviricetes; f__novel_family_23_of_novel_order_48_of_Caudoviricetes; g__Keshuvirus
+2_component_2.1	7.24	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_48_of_Caudoviricetes; f__novel_family_23_of_novel_order_48_of_Caudoviricetes; g__Keshuvirus; s__Keshuvirus_shedlockholmes

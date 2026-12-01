@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_86.1	9.91	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_88_of_Caudoviricetes; f__novel_family_2_of_novel_order_88_of_Caudoviricetes; g__Efquatrovirus; s__Efquatrovirus_SANTOR1

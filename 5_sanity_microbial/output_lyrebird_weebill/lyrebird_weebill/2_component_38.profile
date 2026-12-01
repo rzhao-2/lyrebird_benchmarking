@@ -1,0 +1,4 @@
+sample	coverage	taxonomy
+2_component_38.1	0.55	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes
+2_component_38.1	1.37	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_97_of_novel_order_237_of_Caudoviricetes
+2_component_38.1	10.01	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_84_of_novel_order_237_of_Caudoviricetes; g__Ravinvirus; s__Ravinvirus_N15

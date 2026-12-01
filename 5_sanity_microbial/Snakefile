@@ -50,18 +50,35 @@ viral_metadata = '../viral_metadata_reconstructed.tsv'
 
 ##################################################################### reference databases
 
-lyrebird_metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.3/metapackage/lyrebird_v0.3.1_phrog_v4.1_20250720.smpkg"
+lyrebird_metapackage = config.get("lyrebird_metapackage", "/mnt/hpccs01/work/microbiome/db/singlem/lyrebird_v0.3.1_phrog_v4.1_metapackage_20250720.smpkg.zb")
+
+# Lyrebird versions that can be benchmarked side by side. Each is a "tool" whose
+# outputs go in output_<tool>/. Choose which to run with
+#   --config lyrebird_tools=lyrebird,lyrebird_weebill
+LYREBIRD_TOOLS = str(config.get("lyrebird_tools", "lyrebird")).split(",")
+LYREBIRD_WEEBILL_REPO = config.get("lyrebird_weebill_repo", "/scratch/microbiome/woodcrob/non_sensitive/scratch/singlem_lyrebird_weebill")
+LYREBIRD_COMMANDS = {
+    "lyrebird": pixi("lyrebird") + "lyrebird",  # singlem 0.19.0
+    "lyrebird_weebill": f"pixi run --frozen --manifest-path {LYREBIRD_WEEBILL_REPO}/pixi.toml -e typical lyrebird",  # singlem lyrebird_weebill branch
+}
+LYREBIRD_METAPACKAGES = {
+    "lyrebird": lyrebird_metapackage,
+    "lyrebird_weebill": config.get("lyrebird_weebill_metapackage", "/scratch/microbiome/woodcrob/non_sensitive/scratch/lyrebird_v0.4.0_phrag4.1_weebill_20261130.smpkg"),
+}
+
 # lyrebird_metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.3/metapackage/lyrebird_v0.0.3_phrog_v4.1_metapackage.smpkg"
 # lyrebird_metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.3/metapackage/phrog4.1_v0.3.2025_06_12.smpkg"
 
 #####################################################################
 
 
+tools = LYREBIRD_TOOLS
+
 rule all:
     input:
         expand(output_prefix+"{tool}/opal/{sample}.opal_report", sample=datasets, tool=tools),
-        output_dirs_dict['lyrebird'] + "/lyrebird_fpr.done",
-        output_dirs_dict['lyrebird'] + "/lyrebird_culprits.done",
+        expand(output_prefix+"{tool}/{tool}_fpr.done", tool=tools),
+        expand(output_prefix+"{tool}/{tool}_culprits.done", tool=tools),
 
 rule generate_community_and_reads:
     output:
@@ -123,50 +140,59 @@ rule opal:
 ###############################################################################################
 
 rule lyrebird_run_to_profile:
+    wildcard_constraints:
+        tool="|".join(LYREBIRD_COMMANDS.keys()),
     input:
         r1=fastq_dir + "/{sample}.1.fq.gz",
         r2=fastq_dir + "/{sample}.2.fq.gz",
-        db=lyrebird_metapackage,
+        db=lambda wc: LYREBIRD_METAPACKAGES[wc.tool],
     benchmark:
-        benchmark_dir + "/lyrebird/{sample}-"+str(num_threads)+"threads.benchmark"
+        benchmark_dir + "/{tool}/{sample}-"+str(num_threads)+"threads.benchmark"
     output:
-        report=output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.profile",
-        otu_table = output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.otu_table",
-        done=touch(output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.profile.done")
+        report=output_prefix + "{tool}/{tool}/{sample}.profile",
+        otu_table = output_prefix + "{tool}/{tool}/{sample}.otu_table",
+        done=touch(output_prefix + "{tool}/{tool}/{sample}.profile.done")
     threads:
         num_threads
     resources:
         mem_mb = 8*1024,
         runtime = 1*60,
     log:
-        output_dirs_dict['lyrebird'] + "/logs/lyrebird/{sample}.log"
+        output_prefix + "{tool}/logs/{tool}/{sample}.log"
+    params:
+        lyrebird=lambda wc: LYREBIRD_COMMANDS[wc.tool],
     shell:
-        pixi('lyrebird') + "lyrebird pipe --threads {threads} -1 {input.r1} -2 {input.r2} -p {output.report} --otu-table {output.otu_table} --output-extras --metapackage {input.db} &> {log}"
+        "{params.lyrebird} pipe --threads {threads} -1 {input.r1} -2 {input.r2} -p {output.report} --otu-table {output.otu_table} --output-extras --metapackage {input.db} &> {log}"
 
 rule calculate_fpr:
+    wildcard_constraints:
+        tool="|".join(LYREBIRD_COMMANDS.keys()),
     input:
         viral_rep_paths = genome_fasta_paths,
-        otu_tables = expand(output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.otu_table", sample=datasets),
+        otu_tables = expand(output_prefix + "{{tool}}/{{tool}}/{sample}.otu_table", sample=datasets),
         genomewise_tables = expand(truth_dir + "/{sample}.genomewise.csv", sample=datasets),
         r1 = expand(fastq_dir + "/{sample}.1.fq.gz", sample=datasets),
         r2 = expand(fastq_dir + "/{sample}.2.fq.gz", sample=datasets),
-        done = expand(output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.profile.done", sample=datasets)
+        done = expand(output_prefix + "{{tool}}/{{tool}}/{sample}.profile.done", sample=datasets)
     output:
-        fpr_report = output_dirs_dict['lyrebird'] + "/lyrebird_fpr.tsv",
-        done = touch(output_dirs_dict['lyrebird'] + "/lyrebird_fpr.done")
+        fpr_report = output_prefix + "{tool}/{tool}_fpr.tsv",
+        done = touch(output_prefix + "{tool}/{tool}_fpr.done")
     log:
-        output_dirs_dict['lyrebird'] + "/logs/lyrebird/lyrebird_fpr.log"
+        output_prefix + "{tool}/logs/{tool}/{tool}_fpr.log"
     script:
         "fpr.py"
 
 rule investigate_culprits:
+    wildcard_constraints:
+        tool="|".join(LYREBIRD_COMMANDS.keys()),
     input:
-        otu_tables = expand(output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.otu_table", sample=datasets),
-        done = expand(output_dirs_dict['lyrebird'] + "/lyrebird/{sample}.profile.done", sample=datasets)
+        viral_rep_paths = genome_fasta_paths,
+        otu_tables = expand(output_prefix + "{{tool}}/{{tool}}/{sample}.otu_table", sample=datasets),
+        done = expand(output_prefix + "{{tool}}/{{tool}}/{sample}.profile.done", sample=datasets)
     output:
-        culprits = output_dirs_dict['lyrebird'] + "/lyrebird_culprits.tsv",
-        done = touch(output_dirs_dict['lyrebird'] + "/lyrebird_culprits.done")
+        culprits = output_prefix + "{tool}/{tool}_culprits.tsv",
+        done = touch(output_prefix + "{tool}/{tool}_culprits.done")
     log:
-        output_dirs_dict['lyrebird'] + "/logs/lyrebird/lyrebird_culprits.log"
+        output_prefix + "{tool}/logs/{tool}/{tool}_culprits.log"
     script:
         "investigate_culprits.py"

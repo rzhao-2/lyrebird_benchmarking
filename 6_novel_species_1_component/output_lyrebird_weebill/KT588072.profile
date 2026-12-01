@@ -1,0 +1,4 @@
+sample	coverage	taxonomy
+KT588072.1	1.08	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+KT588072.1	0.44	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_88_of_Caudoviricetes; f__novel_family_2_of_novel_order_88_of_Caudoviricetes
+KT588072.1	10.51	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_88_of_Caudoviricetes; f__novel_family_2_of_novel_order_88_of_Caudoviricetes; g__novel_genus_1_of_novel_subfamily_2_of_novel_family_2_of_novel_order_88_of_Caudoviricetes; s__Enterococcus_phage_IME-EFm5

@@ -1,3 +1,4 @@
 sample	coverage	taxonomy
-2_component_70.1	1.85	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_128_of_Caudoviricetes; f__Herelleviridae; g__Schiekvirus
-2_component_70.1	6.62	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_128_of_Caudoviricetes; f__Herelleviridae; g__Schiekvirus; s__Schiekvirus_EfV12
+2_component_70.1	0.49	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_89_of_Caudoviricetes
+2_component_70.1	0.39	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_79_of_Caudoviricetes; f__novel_family_30_of_novel_order_79_of_Caudoviricetes; g__novel_genus_27_of_novel_subfamily_0_of_novel_family_30_of_novel_order_79_of_Caudoviricetes
+2_component_70.1	8.09	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_89_of_Caudoviricetes; f__novel_family_82_of_novel_order_89_of_Caudoviricetes; g__Pleeduovirus; s__Pleeduovirus_PLE2

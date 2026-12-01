@@ -95,19 +95,19 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_38.biobox	class	Bray-Curtis distance	SAMPLEID	0.5
 2_component_38.biobox	order	Bray-Curtis distance	SAMPLEID	0.5
 2_component_38.biobox	family	Bray-Curtis distance	SAMPLEID	0.5
-2_component_38.biobox	genus	Bray-Curtis distance	SAMPLEID	0.4840525328330207
-2_component_38.biobox	species	Bray-Curtis distance	SAMPLEID	0.4840525328330207
+2_component_38.biobox	genus	Bray-Curtis distance	SAMPLEID	0.46047316791690707
+2_component_38.biobox	species	Bray-Curtis distance	SAMPLEID	0.46047316791690707
 2_component_38.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 2_component_38.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 2_component_38.biobox	class	Shannon diversity	SAMPLEID	0.0
 2_component_38.biobox	class	Shannon equitability	SAMPLEID	0.0
 2_component_38.biobox	order	Shannon diversity	SAMPLEID	0.0
 2_component_38.biobox	order	Shannon equitability	SAMPLEID	0.0
-2_component_38.biobox	family	Shannon diversity	SAMPLEID	0.0
-2_component_38.biobox	family	Shannon equitability	SAMPLEID	0.0
-2_component_38.biobox	genus	Shannon diversity	SAMPLEID	0.059866801047993044
+2_component_38.biobox	family	Shannon diversity	SAMPLEID	0.4166320398732854
+2_component_38.biobox	family	Shannon equitability	SAMPLEID	0.6010729778006417
+2_component_38.biobox	genus	Shannon diversity	SAMPLEID	0.1352229621469785
 2_component_38.biobox	genus	Shannon equitability	SAMPLEID	0.0
-2_component_38.biobox	species	Shannon diversity	SAMPLEID	0.059866801047993044
+2_component_38.biobox	species	Shannon diversity	SAMPLEID	0.1352229621469785
 2_component_38.biobox	species	Shannon equitability	SAMPLEID	0.0
 2_component_38.biobox	kingdom	True positives	SAMPLEID	1.0
 2_component_38.biobox	kingdom	False negatives	SAMPLEID	1.0
@@ -139,11 +139,11 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_38.biobox	order	Jaccard index	SAMPLEID	0.5
 2_component_38.biobox	family	True positives	SAMPLEID	1.0
 2_component_38.biobox	family	False negatives	SAMPLEID	1.0
-2_component_38.biobox	family	False positives	SAMPLEID	0.0
+2_component_38.biobox	family	False positives	SAMPLEID	1.0
 2_component_38.biobox	family	Completeness	SAMPLEID	0.5
-2_component_38.biobox	family	Purity	SAMPLEID	1.0
-2_component_38.biobox	family	F1 score	SAMPLEID	0.6666666666666666
-2_component_38.biobox	family	Jaccard index	SAMPLEID	0.5
+2_component_38.biobox	family	Purity	SAMPLEID	0.5
+2_component_38.biobox	family	F1 score	SAMPLEID	0.5
+2_component_38.biobox	family	Jaccard index	SAMPLEID	0.3333333333333333
 2_component_38.biobox	genus	True positives	SAMPLEID	1.0
 2_component_38.biobox	genus	False negatives	SAMPLEID	1.0
 2_component_38.biobox	genus	False positives	SAMPLEID	0.0
@@ -163,21 +163,21 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_38.biobox	class	L1 norm error	SAMPLEID	1.0
 2_component_38.biobox	order	L1 norm error	SAMPLEID	1.0
 2_component_38.biobox	family	L1 norm error	SAMPLEID	1.0
-2_component_38.biobox	genus	L1 norm error	SAMPLEID	0.9381818181818182
-2_component_38.biobox	species	L1 norm error	SAMPLEID	0.9381818181818182
-2_component_38.biobox	na	Weighted UniFrac error	SAMPLEID	0.09008030303030302
+2_component_38.biobox	genus	L1 norm error	SAMPLEID	0.8534759358288769
+2_component_38.biobox	species	L1 norm error	SAMPLEID	0.8534759358288769
+2_component_38.biobox	na	Weighted UniFrac error	SAMPLEID	0.0891626559714795
 2_component_38.biobox	na	Unweighted UniFrac error	SAMPLEID	0.9403122130394858
-2_component_38.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.876363636363636
+2_component_38.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.706951871657754
 2_component_38.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	12.0
 2_component_38.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 2_component_38.biobox	class	Sum of abundances	SAMPLEID	1.0
 2_component_38.biobox	order	Sum of abundances	SAMPLEID	1.0
 2_component_38.biobox	family	Sum of abundances	SAMPLEID	1.0
-2_component_38.biobox	genus	Sum of abundances	SAMPLEID	0.9381818181818182
-2_component_38.biobox	species	Sum of abundances	SAMPLEID	0.9381818181818182
+2_component_38.biobox	genus	Sum of abundances	SAMPLEID	0.8534759358288769
+2_component_38.biobox	species	Sum of abundances	SAMPLEID	0.8534759358288769
 2_component_38.biobox	phylum	Taxon counts	SAMPLEID	1.0
 2_component_38.biobox	class	Taxon counts	SAMPLEID	1.0
 2_component_38.biobox	order	Taxon counts	SAMPLEID	1.0
-2_component_38.biobox	family	Taxon counts	SAMPLEID	1.0
+2_component_38.biobox	family	Taxon counts	SAMPLEID	2.0
 2_component_38.biobox	genus	Taxon counts	SAMPLEID	1.0
 2_component_38.biobox	species	Taxon counts	SAMPLEID	1.0

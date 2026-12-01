@@ -1,2 +1,3 @@
 sample	coverage	taxonomy
-2_component_99.1	10.33	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_22_of_Caudoviricetes; f__novel_family_10_of_novel_order_22_of_Caudoviricetes; g__novel_genus_0_of_novel_subfamily_1_of_novel_family_10_of_novel_order_22_of_Caudoviricetes; s__Vibrio_phage_11895-B1
+2_component_99.1	0.08	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_79_of_Caudoviricetes
+2_component_99.1	8.72	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_79_of_Caudoviricetes; f__novel_family_14_of_novel_order_79_of_Caudoviricetes; g__Biseptimavirus; s__Biseptimavirus_P1105

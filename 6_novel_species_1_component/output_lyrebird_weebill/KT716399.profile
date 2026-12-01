@@ -1,0 +1,8 @@
+sample	coverage	taxonomy
+KT716399.1	1.78	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+KT716399.1	0.44	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes
+KT716399.1	0.96	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_273_of_Caudoviricetes; f__novel_family_2_of_novel_order_273_of_Caudoviricetes
+KT716399.1	1.1	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_8_of_novel_order_237_of_Caudoviricetes
+KT716399.1	2.65	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_273_of_Caudoviricetes; f__novel_family_2_of_novel_order_273_of_Caudoviricetes; g__novel_genus_0_of_Queuovirinae
+KT716399.1	0.69	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_273_of_Caudoviricetes; f__novel_family_2_of_novel_order_273_of_Caudoviricetes; g__novel_genus_4_of_Queuovirinae
+KT716399.1	1.22	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_8_of_novel_order_237_of_Caudoviricetes; g__novel_genus_8_of_novel_subfamily_0_of_novel_family_8_of_novel_order_237_of_Caudoviricetes
