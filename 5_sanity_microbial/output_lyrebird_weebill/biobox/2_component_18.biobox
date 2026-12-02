@@ -1,0 +1,14 @@
+# Taxonomic Profiling Output
+@SampleID:SAMPLEID
+@Version:0.9.1
+@Ranks:kingdom|phylum|class|order|family|genus|species
+@TaxonomyID:ncbi-taxonomy_DATE
+@@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE
+1	kingdom	1	d__Viruses	100.0
+3	phylum	1|3	d__Viruses|p__Uroviricota	100.0
+5	class	1|3|5	d__Viruses|p__Uroviricota|c__Caudoviricetes	100.0
+7	order	1|3|5|7	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes	95.33106960950764
+9	family	1|3|5|7|9	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__Kyanoviridae	94.14261460101866
+15	genus	1|3|5|7|9|15	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__Kyanoviridae|g__Greenvirus	4.66893039049236
+11	genus	1|3|5|7|9|11	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__Kyanoviridae|g__Lowelvirus	84.80475382003395
+13	species	1|3|5|7|9|11|13	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__Kyanoviridae|g__Lowelvirus|s__Lowelvirus_tuscon4d	84.80475382003395

@@ -1,0 +1,3 @@
+sample	coverage	taxonomy
+KU958700.1	0.69	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+KU958700.1	9.68	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_55_of_Caudoviricetes; f__novel_family_33_of_novel_order_55_of_Caudoviricetes; g__novel_genus_4_of_novel_subfamily_0_of_novel_family_33_of_novel_order_55_of_Caudoviricetes||novel_family_30_of_novel_order_55_of_Caudoviricetes; s__Streptomyces_phage_Chymera

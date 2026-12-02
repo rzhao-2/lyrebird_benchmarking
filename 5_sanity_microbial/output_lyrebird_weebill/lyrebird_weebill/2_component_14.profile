@@ -1,0 +1,4 @@
+sample	coverage	taxonomy
+2_component_14.1	1.51	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+2_component_14.1	0.71	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes
+2_component_14.1	10.08	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_191_of_novel_order_237_of_Caudoviricetes; g__novel_genus_168_of_novel_subfamily_0_of_novel_family_191_of_novel_order_237_of_Caudoviricetes||novel_family_81_of_novel_order_237_of_Caudoviricetes; s__Salmonella_phage_vB_SosS_Oslo

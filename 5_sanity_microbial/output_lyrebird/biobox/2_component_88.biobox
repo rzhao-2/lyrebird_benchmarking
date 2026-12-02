@@ -7,7 +7,7 @@
 1	kingdom	1	d__Viruses	100.0
 3	phylum	1|3	d__Viruses|p__Uroviricota	100.0
 5	class	1|3|5	d__Viruses|p__Uroviricota|c__Caudoviricetes	100.0
-7	order	1|3|5|7	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_9_of_Caudoviricetes	92.93032786885247
-9	family	1|3|5|7|9	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_9_of_Caudoviricetes|f__Autographiviridae	92.93032786885247
-11	genus	1|3|5|7|9|11	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_9_of_Caudoviricetes|f__Autographiviridae|g__Acadevirus	92.93032786885247
-13	species	1|3|5|7|9|11|13	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_9_of_Caudoviricetes|f__Autographiviridae|g__Acadevirus|s__Acadevirus_Pm5460	92.93032786885247
+7	order	1|3|5|7	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes	100.0
+9	family	1|3|5|7|9	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__novel_family_0_of_novel_order_23_of_Caudoviricetes	100.0
+11	genus	1|3|5|7|9|11	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__novel_family_0_of_novel_order_23_of_Caudoviricetes|g__Mimasvirus	100.0
+13	species	1|3|5|7|9|11|13	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_23_of_Caudoviricetes|f__novel_family_0_of_novel_order_23_of_Caudoviricetes|g__Mimasvirus|s__Mimasvirus_GAP32	100.0

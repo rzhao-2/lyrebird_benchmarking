@@ -1,0 +1,3 @@
+tool	n_samples	n_samples_with_false_viral	true_viral	false_viral	false_viral_fraction_of_viral_calls	true_microbial	false_microbial	root_viral	root_microbial
+lyrebird	100	60	9193	350	0.03667609766320863	17139	276	146	498
+lyrebird_weebill	100	63	9217	356	0.037187924370625715	17614	288	182	647

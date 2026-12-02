@@ -1,18 +1,21 @@
 import os
 from os.path import join
 
-fq_dir = "/home/n10927662/rossenzhao/land-use-viromes/fq"
-otu_tables_outdir = "/home/n10927662/rossenzhao/land-use-viromes/lyrebird-0.3.1/otu_tables"
-profiles_output = "/home/n10927662/rossenzhao/land-use-viromes/lyrebird-0.3.1/profiles"
-contigs = "/home/n10927662/rossenzhao/land-use-viromes/genomes/contigs2.fa"
+# Software environments are managed by pixi (see pixi.toml at the repository root).
+PIXI_MANIFEST = os.path.abspath(os.path.join(workflow.basedir, '../..', 'pixi.toml'))
+def pixi(env):
+    return f"pixi run --frozen --manifest-path {PIXI_MANIFEST} -e {env} "
 
-# Ensure output directories exist
-os.makedirs(otu_tables_outdir, exist_ok=True)
-os.makedirs(profiles_output, exist_ok=True)
-# Ensure logs directory exists
-os.makedirs("logs", exist_ok=True)
+# Inputs can be overridden with --config key=value
+fq_dir = config.get("fq_dir", "/home/n10927662/rossenzhao/land-use-viromes/fq")
+contigs = config.get("contigs", "/home/n10927662/rossenzhao/land-use-viromes/genomes/contigs2.fa")
+metapackage = config.get("metapackage", "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.3/metapackage/lyrebird_v0.3.1_phrog_v4.1_20250720.smpkg")
 
-metapackage = "/mnt/hpccs01/work/microbiome/msingle/rossenzhao/phrogs_v4.1/0.3/metapackage/lyrebird_v0.3.1_phrog_v4.1_20250720.smpkg"
+# Outputs are written inside this workflow's directory (snakemake creates
+# output and log directories itself)
+workdir: workflow.basedir
+otu_tables_outdir = "otu_tables"
+profiles_output = "profiles"
 
 # fastq filenames are in format of {sample}_1.fastq.gz and {sample}_2.fastq.gz
 def get_fastq_filenames(sample):
@@ -39,12 +42,10 @@ rule run_lyrebird:
     threads: lambda wildcards, attempt: 2 ** (attempt - 1)
     resources:
         mem_mb=lambda wildcards, attempt: 8 * 1024 * (2 ** (attempt - 1)),
-    conda:
-        "singlem-v0.19.0"
     log:
         join("logs", "lyrebird_{sample}.log")
     shell:
-        "lyrebird pipe -1 {input.r1} -2 {input.r2} --output-extras --otu-table {output.otu_table} -p {output.profile} --metapackage {input.db} &> {log}"
+        pixi('lyrebird') + "lyrebird pipe -1 {input.r1} -2 {input.r2} --output-extras --otu-table {output.otu_table} -p {output.profile} --metapackage {input.db} &> {log}"
 
 rule land_use_cluster:
     input:
@@ -56,12 +57,10 @@ rule land_use_cluster:
     threads: 1
     resources:
         mem_mb=24 * 1024,
-    conda:
-        "singlem-v0.19.0"
     log:
         join("logs", "lyrebird_0.3.1_cluster.log")
     shell:
-        "singlem summarise --cluster --input-otu-tables {params.otu_table_glob} --output-otu-table {output.clustered_otu_table} &> {log}"
+        pixi('lyrebird') + "singlem summarise --cluster --input-otu-tables {params.otu_table_glob} --output-otu-table {output.clustered_otu_table} &> {log}"
 
 rule lyrebird_contigs:
     input:
@@ -72,9 +71,7 @@ rule lyrebird_contigs:
     threads: 32
     resources:
         mem_mb=128 * 1024,
-    conda:
-        "singlem-v0.19.0"
     log:
         join("logs", "lyrebird_contigs_0.3.1.log")
     shell:
-        "lyrebird pipe --threads {threads} --genome-fasta-files {input.contigs} --output-extras --otu-table {output.otu_table} --metapackage {input.db} &> {log}"
+        pixi('lyrebird') + "lyrebird pipe --threads {threads} --genome-fasta-files {input.contigs} --output-extras --otu-table {output.otu_table} --metapackage {input.db} &> {log}"

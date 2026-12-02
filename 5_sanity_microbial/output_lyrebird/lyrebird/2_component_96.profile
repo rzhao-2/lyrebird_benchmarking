@@ -1,2 +1,4 @@
 sample	coverage	taxonomy
-2_component_96.1	7.58	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_9_of_Caudoviricetes; f__Autographiviridae; g__Tangaroavirus; s__Tangaroavirus_NATL2A133
+2_component_96.1	0.23	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes
+2_component_96.1	0.6	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes; f__novel_family_16_of_novel_order_49_of_Caudoviricetes; g__Timshelvirus
+2_component_96.1	7.9	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes; f__novel_family_16_of_novel_order_49_of_Caudoviricetes; g__Timshelvirus; s__Timshelvirus_SWU2

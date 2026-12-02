@@ -93,22 +93,22 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 marine3.biobox	kingdom	Bray-Curtis distance	SAMPLEID	0.0
 marine3.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.0
 marine3.biobox	class	Bray-Curtis distance	SAMPLEID	0.0
-marine3.biobox	order	Bray-Curtis distance	SAMPLEID	0.05443548387096772
-marine3.biobox	family	Bray-Curtis distance	SAMPLEID	0.05443548387096772
-marine3.biobox	genus	Bray-Curtis distance	SAMPLEID	0.05156723963599595
-marine3.biobox	species	Bray-Curtis distance	SAMPLEID	0.05156723963599595
+marine3.biobox	order	Bray-Curtis distance	SAMPLEID	0.010465116279069733
+marine3.biobox	family	Bray-Curtis distance	SAMPLEID	0.010465116279069733
+marine3.biobox	genus	Bray-Curtis distance	SAMPLEID	0.012525487911447714
+marine3.biobox	species	Bray-Curtis distance	SAMPLEID	0.012525487911447714
 marine3.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 marine3.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 marine3.biobox	class	Shannon diversity	SAMPLEID	0.0
 marine3.biobox	class	Shannon equitability	SAMPLEID	0.0
-marine3.biobox	order	Shannon diversity	SAMPLEID	0.6872089733101483
-marine3.biobox	order	Shannon equitability	SAMPLEID	0.991432977848947
-marine3.biobox	family	Shannon diversity	SAMPLEID	0.6872089733101483
-marine3.biobox	family	Shannon equitability	SAMPLEID	0.991432977848947
-marine3.biobox	genus	Shannon diversity	SAMPLEID	0.6896568806601906
-marine3.biobox	genus	Shannon equitability	SAMPLEID	0.9949645616434086
-marine3.biobox	species	Shannon diversity	SAMPLEID	0.6896568806601906
-marine3.biobox	species	Shannon equitability	SAMPLEID	0.9949645616434086
+marine3.biobox	order	Shannon diversity	SAMPLEID	0.6929281272472245
+marine3.biobox	order	Shannon equitability	SAMPLEID	0.9996839728720475
+marine3.biobox	family	Shannon diversity	SAMPLEID	0.6929281272472245
+marine3.biobox	family	Shannon equitability	SAMPLEID	0.9996839728720475
+marine3.biobox	genus	Shannon diversity	SAMPLEID	0.6940738974524119
+marine3.biobox	genus	Shannon equitability	SAMPLEID	1.0013369698650696
+marine3.biobox	species	Shannon diversity	SAMPLEID	0.6940738974524119
+marine3.biobox	species	Shannon equitability	SAMPLEID	1.0013369698650696
 marine3.biobox	kingdom	True positives	SAMPLEID	1.0
 marine3.biobox	kingdom	False negatives	SAMPLEID	0.0
 marine3.biobox	kingdom	False positives	SAMPLEID	0.0
@@ -161,20 +161,20 @@ marine3.biobox	species	Jaccard index	SAMPLEID	1.0
 marine3.biobox	kingdom	L1 norm error	SAMPLEID	0.0
 marine3.biobox	phylum	L1 norm error	SAMPLEID	0.0
 marine3.biobox	class	L1 norm error	SAMPLEID	0.0
-marine3.biobox	order	L1 norm error	SAMPLEID	0.10887096774193544
-marine3.biobox	family	L1 norm error	SAMPLEID	0.10887096774193544
-marine3.biobox	genus	L1 norm error	SAMPLEID	0.10282258064516128
-marine3.biobox	species	L1 norm error	SAMPLEID	0.10282258064516128
-marine3.biobox	na	Weighted UniFrac error	SAMPLEID	0.002828629032258065
+marine3.biobox	order	L1 norm error	SAMPLEID	0.020930232558139465
+marine3.biobox	family	L1 norm error	SAMPLEID	0.020930232558139465
+marine3.biobox	genus	L1 norm error	SAMPLEID	0.025
+marine3.biobox	species	L1 norm error	SAMPLEID	0.025
+marine3.biobox	na	Weighted UniFrac error	SAMPLEID	0.0006004844961240331
 marine3.biobox	na	Unweighted UniFrac error	SAMPLEID	0.4403122130394858
-marine3.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	0.42338709677419356
+marine3.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	0.09186046511627914
 marine3.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	5.0
 marine3.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 marine3.biobox	class	Sum of abundances	SAMPLEID	1.0
 marine3.biobox	order	Sum of abundances	SAMPLEID	1.0
 marine3.biobox	family	Sum of abundances	SAMPLEID	1.0
-marine3.biobox	genus	Sum of abundances	SAMPLEID	0.9939516129032259
-marine3.biobox	species	Sum of abundances	SAMPLEID	0.9939516129032259
+marine3.biobox	genus	Sum of abundances	SAMPLEID	0.9959302325581395
+marine3.biobox	species	Sum of abundances	SAMPLEID	0.9959302325581395
 marine3.biobox	phylum	Taxon counts	SAMPLEID	1.0
 marine3.biobox	class	Taxon counts	SAMPLEID	1.0
 marine3.biobox	order	Taxon counts	SAMPLEID	2.0

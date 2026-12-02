@@ -93,21 +93,21 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_21.biobox	kingdom	Bray-Curtis distance	SAMPLEID	0.5
 2_component_21.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.5
 2_component_21.biobox	class	Bray-Curtis distance	SAMPLEID	0.5
-2_component_21.biobox	order	Bray-Curtis distance	SAMPLEID	0.5
-2_component_21.biobox	family	Bray-Curtis distance	SAMPLEID	0.5
-2_component_21.biobox	genus	Bray-Curtis distance	SAMPLEID	0.5
-2_component_21.biobox	species	Bray-Curtis distance	SAMPLEID	0.5
+2_component_21.biobox	order	Bray-Curtis distance	SAMPLEID	0.4979302188054405
+2_component_21.biobox	family	Bray-Curtis distance	SAMPLEID	0.4979302188054405
+2_component_21.biobox	genus	Bray-Curtis distance	SAMPLEID	0.4910071942446043
+2_component_21.biobox	species	Bray-Curtis distance	SAMPLEID	0.4910071942446043
 2_component_21.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 2_component_21.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 2_component_21.biobox	class	Shannon diversity	SAMPLEID	0.0
 2_component_21.biobox	class	Shannon equitability	SAMPLEID	0.0
-2_component_21.biobox	order	Shannon diversity	SAMPLEID	0.0
+2_component_21.biobox	order	Shannon diversity	SAMPLEID	0.008210910344069948
 2_component_21.biobox	order	Shannon equitability	SAMPLEID	0.0
-2_component_21.biobox	family	Shannon diversity	SAMPLEID	0.0
+2_component_21.biobox	family	Shannon diversity	SAMPLEID	0.008210910344069948
 2_component_21.biobox	family	Shannon equitability	SAMPLEID	0.0
-2_component_21.biobox	genus	Shannon diversity	SAMPLEID	0.0
+2_component_21.biobox	genus	Shannon diversity	SAMPLEID	0.0347038974244164
 2_component_21.biobox	genus	Shannon equitability	SAMPLEID	0.0
-2_component_21.biobox	species	Shannon diversity	SAMPLEID	0.0
+2_component_21.biobox	species	Shannon diversity	SAMPLEID	0.0347038974244164
 2_component_21.biobox	species	Shannon equitability	SAMPLEID	0.0
 2_component_21.biobox	kingdom	True positives	SAMPLEID	1.0
 2_component_21.biobox	kingdom	False negatives	SAMPLEID	1.0
@@ -161,20 +161,20 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_21.biobox	kingdom	L1 norm error	SAMPLEID	1.0
 2_component_21.biobox	phylum	L1 norm error	SAMPLEID	1.0
 2_component_21.biobox	class	L1 norm error	SAMPLEID	1.0
-2_component_21.biobox	order	L1 norm error	SAMPLEID	1.0
-2_component_21.biobox	family	L1 norm error	SAMPLEID	1.0
-2_component_21.biobox	genus	L1 norm error	SAMPLEID	1.0
-2_component_21.biobox	species	L1 norm error	SAMPLEID	1.0
-2_component_21.biobox	na	Weighted UniFrac error	SAMPLEID	0.09075
-2_component_21.biobox	na	Unweighted UniFrac error	SAMPLEID	0.5
-2_component_21.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	7.0
-2_component_21.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	7.0
+2_component_21.biobox	order	L1 norm error	SAMPLEID	0.9917550058892814
+2_component_21.biobox	family	L1 norm error	SAMPLEID	0.9917550058892814
+2_component_21.biobox	genus	L1 norm error	SAMPLEID	0.9646643109540637
+2_component_21.biobox	species	L1 norm error	SAMPLEID	0.9646643109540637
+2_component_21.biobox	na	Weighted UniFrac error	SAMPLEID	0.09023733804475854
+2_component_21.biobox	na	Unweighted UniFrac error	SAMPLEID	1.2938475665748392
+2_component_21.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.9128386336866905
+2_component_21.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	15.0
 2_component_21.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 2_component_21.biobox	class	Sum of abundances	SAMPLEID	1.0
-2_component_21.biobox	order	Sum of abundances	SAMPLEID	1.0
-2_component_21.biobox	family	Sum of abundances	SAMPLEID	1.0
-2_component_21.biobox	genus	Sum of abundances	SAMPLEID	1.0
-2_component_21.biobox	species	Sum of abundances	SAMPLEID	1.0
+2_component_21.biobox	order	Sum of abundances	SAMPLEID	0.9917550058892814
+2_component_21.biobox	family	Sum of abundances	SAMPLEID	0.9917550058892814
+2_component_21.biobox	genus	Sum of abundances	SAMPLEID	0.9646643109540637
+2_component_21.biobox	species	Sum of abundances	SAMPLEID	0.9646643109540637
 2_component_21.biobox	phylum	Taxon counts	SAMPLEID	1.0
 2_component_21.biobox	class	Taxon counts	SAMPLEID	1.0
 2_component_21.biobox	order	Taxon counts	SAMPLEID	1.0

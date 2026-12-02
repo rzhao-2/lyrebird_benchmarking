@@ -9,3 +9,6 @@ get_novel_microbes/genomad
 */*/logs
 !.gitignore
 
+# pixi environments
+.pixi/*
+!.pixi/config.toml

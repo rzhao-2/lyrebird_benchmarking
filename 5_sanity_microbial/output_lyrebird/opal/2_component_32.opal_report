@@ -94,20 +94,20 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_32.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.5
 2_component_32.biobox	class	Bray-Curtis distance	SAMPLEID	0.5
 2_component_32.biobox	order	Bray-Curtis distance	SAMPLEID	0.5
-2_component_32.biobox	family	Bray-Curtis distance	SAMPLEID	0.49554140127388535
-2_component_32.biobox	genus	Bray-Curtis distance	SAMPLEID	0.4772277227722772
-2_component_32.biobox	species	Bray-Curtis distance	SAMPLEID	0.4772277227722772
+2_component_32.biobox	family	Bray-Curtis distance	SAMPLEID	0.5
+2_component_32.biobox	genus	Bray-Curtis distance	SAMPLEID	0.5
+2_component_32.biobox	species	Bray-Curtis distance	SAMPLEID	0.5
 2_component_32.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 2_component_32.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 2_component_32.biobox	class	Shannon diversity	SAMPLEID	0.0
 2_component_32.biobox	class	Shannon equitability	SAMPLEID	0.0
 2_component_32.biobox	order	Shannon diversity	SAMPLEID	0.0
 2_component_32.biobox	order	Shannon equitability	SAMPLEID	0.0
-2_component_32.biobox	family	Shannon diversity	SAMPLEID	0.01751960482428612
+2_component_32.biobox	family	Shannon diversity	SAMPLEID	0.0
 2_component_32.biobox	family	Shannon equitability	SAMPLEID	0.0
-2_component_32.biobox	genus	Shannon diversity	SAMPLEID	0.08321088214778152
+2_component_32.biobox	genus	Shannon diversity	SAMPLEID	0.0
 2_component_32.biobox	genus	Shannon equitability	SAMPLEID	0.0
-2_component_32.biobox	species	Shannon diversity	SAMPLEID	0.08321088214778152
+2_component_32.biobox	species	Shannon diversity	SAMPLEID	0.0
 2_component_32.biobox	species	Shannon equitability	SAMPLEID	0.0
 2_component_32.biobox	kingdom	True positives	SAMPLEID	1.0
 2_component_32.biobox	kingdom	False negatives	SAMPLEID	1.0
@@ -162,19 +162,19 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_32.biobox	phylum	L1 norm error	SAMPLEID	1.0
 2_component_32.biobox	class	L1 norm error	SAMPLEID	1.0
 2_component_32.biobox	order	L1 norm error	SAMPLEID	1.0
-2_component_32.biobox	family	L1 norm error	SAMPLEID	0.9823232323232324
-2_component_32.biobox	genus	L1 norm error	SAMPLEID	0.912878787878788
-2_component_32.biobox	species	L1 norm error	SAMPLEID	0.912878787878788
-2_component_32.biobox	na	Weighted UniFrac error	SAMPLEID	0.0896824494949495
-2_component_32.biobox	na	Unweighted UniFrac error	SAMPLEID	1.342056932966024
-2_component_32.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.808080808080808
-2_component_32.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	16.0
+2_component_32.biobox	family	L1 norm error	SAMPLEID	1.0
+2_component_32.biobox	genus	L1 norm error	SAMPLEID	1.0
+2_component_32.biobox	species	L1 norm error	SAMPLEID	1.0
+2_component_32.biobox	na	Weighted UniFrac error	SAMPLEID	0.09075
+2_component_32.biobox	na	Unweighted UniFrac error	SAMPLEID	0.5
+2_component_32.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	7.0
+2_component_32.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	7.0
 2_component_32.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 2_component_32.biobox	class	Sum of abundances	SAMPLEID	1.0
 2_component_32.biobox	order	Sum of abundances	SAMPLEID	1.0
-2_component_32.biobox	family	Sum of abundances	SAMPLEID	0.9823232323232324
-2_component_32.biobox	genus	Sum of abundances	SAMPLEID	0.912878787878788
-2_component_32.biobox	species	Sum of abundances	SAMPLEID	0.912878787878788
+2_component_32.biobox	family	Sum of abundances	SAMPLEID	1.0
+2_component_32.biobox	genus	Sum of abundances	SAMPLEID	1.0
+2_component_32.biobox	species	Sum of abundances	SAMPLEID	1.0
 2_component_32.biobox	phylum	Taxon counts	SAMPLEID	1.0
 2_component_32.biobox	class	Taxon counts	SAMPLEID	1.0
 2_component_32.biobox	order	Taxon counts	SAMPLEID	1.0

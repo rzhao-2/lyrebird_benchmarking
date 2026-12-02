@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_47.1	10.42	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_237_of_Caudoviricetes; f__novel_family_178_of_novel_order_237_of_Caudoviricetes; g__Tsukubavirus; s__Tsukubavirus_XPV1

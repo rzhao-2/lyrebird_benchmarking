@@ -2,12 +2,18 @@
 import os
 from os.path import join
 
-genomad_db = "/mnt/hpccs01/home/n10927662/db/genomad_db"
-output_dir = "/home/n10927662/rossenzhao/lyrebird-benchmarking/get_novel_microbes/genomad"
-os.makedirs(output_dir, exist_ok=True)
+# Software environments are managed by pixi (see pixi.toml at the repository root).
+PIXI_MANIFEST = os.path.abspath(os.path.join(workflow.basedir, '..', 'pixi.toml'))
+def pixi(env):
+    return f"pixi run --frozen --manifest-path {PIXI_MANIFEST} -e {env} "
+
+# Inputs can be overridden with --config key=value
+genomad_db = config.get("genomad_db", "/mnt/hpccs01/home/n10927662/db/genomad_db")
+# Outputs are written inside this workflow's directory
+output_dir = join(workflow.basedir, "genomad")
 
 # formatted as name\tpath
-filepaths = "/home/n10927662/rossenzhao/lyrebird-benchmarking/get_novel_microbes/hq_mag_filepaths.txt"
+filepaths = config.get("mag_filepaths", join(workflow.basedir, "hq_mag_filepaths.txt"))
 
 def get_samples_and_filepaths():
     samples = []
@@ -37,8 +43,6 @@ rule genomad:
     resources:
         mem_mb=20 * 1024,
         runtime=8 * 60,
-    conda:
-        "genomad"
     # log:
     #     join("logs", "genomad_find_proviruses_{sample}.log")
     shell:
@@ -46,4 +50,4 @@ rule genomad:
         # genomad annotate --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}; 
         # genomad find-proviruses --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}
         # """
-        "genomad end-to-end --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}"
+        pixi('genomad') + "genomad end-to-end --cleanup -t {threads} {input.genome_fna} {params.outdir} {params.db}"

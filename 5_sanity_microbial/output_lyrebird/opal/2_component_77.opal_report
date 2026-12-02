@@ -93,21 +93,21 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_77.biobox	kingdom	Bray-Curtis distance	SAMPLEID	0.5
 2_component_77.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.5
 2_component_77.biobox	class	Bray-Curtis distance	SAMPLEID	0.5
-2_component_77.biobox	order	Bray-Curtis distance	SAMPLEID	0.5
-2_component_77.biobox	family	Bray-Curtis distance	SAMPLEID	0.489459815546772
-2_component_77.biobox	genus	Bray-Curtis distance	SAMPLEID	0.48470744680851063
-2_component_77.biobox	species	Bray-Curtis distance	SAMPLEID	0.48470744680851063
+2_component_77.biobox	order	Bray-Curtis distance	SAMPLEID	0.48537234042553196
+2_component_77.biobox	family	Bray-Curtis distance	SAMPLEID	0.48537234042553196
+2_component_77.biobox	genus	Bray-Curtis distance	SAMPLEID	0.48537234042553196
+2_component_77.biobox	species	Bray-Curtis distance	SAMPLEID	0.4673090158293186
 2_component_77.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 2_component_77.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 2_component_77.biobox	class	Shannon diversity	SAMPLEID	0.0
 2_component_77.biobox	class	Shannon equitability	SAMPLEID	0.0
-2_component_77.biobox	order	Shannon diversity	SAMPLEID	0.0
+2_component_77.biobox	order	Shannon diversity	SAMPLEID	0.055200203871475305
 2_component_77.biobox	order	Shannon equitability	SAMPLEID	0.0
-2_component_77.biobox	family	Shannon diversity	SAMPLEID	0.040425896237731386
+2_component_77.biobox	family	Shannon diversity	SAMPLEID	0.055200203871475305
 2_component_77.biobox	family	Shannon equitability	SAMPLEID	0.0
-2_component_77.biobox	genus	Shannon diversity	SAMPLEID	0.05755741647003632
+2_component_77.biobox	genus	Shannon diversity	SAMPLEID	0.055200203871475305
 2_component_77.biobox	genus	Shannon equitability	SAMPLEID	0.0
-2_component_77.biobox	species	Shannon diversity	SAMPLEID	0.05755741647003632
+2_component_77.biobox	species	Shannon diversity	SAMPLEID	0.11487798004531019
 2_component_77.biobox	species	Shannon equitability	SAMPLEID	0.0
 2_component_77.biobox	kingdom	True positives	SAMPLEID	1.0
 2_component_77.biobox	kingdom	False negatives	SAMPLEID	1.0
@@ -161,20 +161,20 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_77.biobox	kingdom	L1 norm error	SAMPLEID	1.0
 2_component_77.biobox	phylum	L1 norm error	SAMPLEID	1.0
 2_component_77.biobox	class	L1 norm error	SAMPLEID	1.0
-2_component_77.biobox	order	L1 norm error	SAMPLEID	1.0
-2_component_77.biobox	family	L1 norm error	SAMPLEID	0.9587096774193548
-2_component_77.biobox	genus	L1 norm error	SAMPLEID	0.9406451612903226
-2_component_77.biobox	species	L1 norm error	SAMPLEID	0.9406451612903226
-2_component_77.biobox	na	Weighted UniFrac error	SAMPLEID	0.08981795698924731
-2_component_77.biobox	na	Unweighted UniFrac error	SAMPLEID	1.342056932966024
-2_component_77.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.84
+2_component_77.biobox	order	L1 norm error	SAMPLEID	0.9431524547803618
+2_component_77.biobox	family	L1 norm error	SAMPLEID	0.9431524547803618
+2_component_77.biobox	genus	L1 norm error	SAMPLEID	0.9431524547803618
+2_component_77.biobox	species	L1 norm error	SAMPLEID	0.8772609819121446
+2_component_77.biobox	na	Weighted UniFrac error	SAMPLEID	0.08890934539190354
+2_component_77.biobox	na	Unweighted UniFrac error	SAMPLEID	1.3259871441689626
+2_component_77.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.70671834625323
 2_component_77.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	16.0
 2_component_77.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 2_component_77.biobox	class	Sum of abundances	SAMPLEID	1.0
-2_component_77.biobox	order	Sum of abundances	SAMPLEID	1.0
-2_component_77.biobox	family	Sum of abundances	SAMPLEID	0.9587096774193548
-2_component_77.biobox	genus	Sum of abundances	SAMPLEID	0.9406451612903226
-2_component_77.biobox	species	Sum of abundances	SAMPLEID	0.9406451612903226
+2_component_77.biobox	order	Sum of abundances	SAMPLEID	0.9431524547803618
+2_component_77.biobox	family	Sum of abundances	SAMPLEID	0.9431524547803618
+2_component_77.biobox	genus	Sum of abundances	SAMPLEID	0.9431524547803618
+2_component_77.biobox	species	Sum of abundances	SAMPLEID	0.8772609819121446
 2_component_77.biobox	phylum	Taxon counts	SAMPLEID	1.0
 2_component_77.biobox	class	Taxon counts	SAMPLEID	1.0
 2_component_77.biobox	order	Taxon counts	SAMPLEID	1.0

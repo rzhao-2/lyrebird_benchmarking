@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_52.1	10.11	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_31_of_Caudoviricetes; f__novel_family_0_of_novel_order_31_of_Caudoviricetes; g__Andromedavirus; s__Andromedavirus_blastoid

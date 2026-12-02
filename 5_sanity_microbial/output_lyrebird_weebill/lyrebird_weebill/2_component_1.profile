@@ -1,0 +1,5 @@
+sample	coverage	taxonomy
+2_component_1.1	1.79	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes
+2_component_1.1	0.96	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes; f__novel_family_16_of_novel_order_49_of_Caudoviricetes
+2_component_1.1	0.55	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes; f__novel_family_16_of_novel_order_49_of_Caudoviricetes; g__Backyardiganvirus
+2_component_1.1	10.13	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_49_of_Caudoviricetes; f__novel_family_16_of_novel_order_49_of_Caudoviricetes; g__Backyardiganvirus; s__Backyardiganvirus_peaches

@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_88.1	10.01	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_23_of_Caudoviricetes; f__novel_family_0_of_novel_order_23_of_Caudoviricetes; g__Mimasvirus; s__Mimasvirus_GAP32

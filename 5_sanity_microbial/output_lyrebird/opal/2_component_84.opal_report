@@ -93,22 +93,22 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_84.biobox	kingdom	Bray-Curtis distance	SAMPLEID	0.5
 2_component_84.biobox	phylum	Bray-Curtis distance	SAMPLEID	0.5
 2_component_84.biobox	class	Bray-Curtis distance	SAMPLEID	0.5
-2_component_84.biobox	order	Bray-Curtis distance	SAMPLEID	0.4955872369314325
-2_component_84.biobox	family	Bray-Curtis distance	SAMPLEID	0.4955872369314325
-2_component_84.biobox	genus	Bray-Curtis distance	SAMPLEID	0.4955872369314325
-2_component_84.biobox	species	Bray-Curtis distance	SAMPLEID	0.4955872369314325
+2_component_84.biobox	order	Bray-Curtis distance	SAMPLEID	0.5
+2_component_84.biobox	family	Bray-Curtis distance	SAMPLEID	0.5
+2_component_84.biobox	genus	Bray-Curtis distance	SAMPLEID	0.5
+2_component_84.biobox	species	Bray-Curtis distance	SAMPLEID	0.5
 2_component_84.biobox	phylum	Shannon diversity	SAMPLEID	0.0
 2_component_84.biobox	phylum	Shannon equitability	SAMPLEID	0.0
 2_component_84.biobox	class	Shannon diversity	SAMPLEID	0.0
 2_component_84.biobox	class	Shannon equitability	SAMPLEID	0.0
-2_component_84.biobox	order	Shannon diversity	SAMPLEID	0.017342668532954627
+2_component_84.biobox	order	Shannon diversity	SAMPLEID	0.0
 2_component_84.biobox	order	Shannon equitability	SAMPLEID	0.0
-2_component_84.biobox	family	Shannon diversity	SAMPLEID	0.017342668532954627
+2_component_84.biobox	family	Shannon diversity	SAMPLEID	0.0
 2_component_84.biobox	family	Shannon equitability	SAMPLEID	0.0
-2_component_84.biobox	genus	Shannon diversity	SAMPLEID	0.017342668532954627
+2_component_84.biobox	genus	Shannon diversity	SAMPLEID	0.0
 2_component_84.biobox	genus	Shannon equitability	SAMPLEID	0.0
-2_component_84.biobox	species	Shannon diversity	SAMPLEID	0.017342668532954627
-2_component_84.biobox	species	Shannon equitability	SAMPLEID	0.0
+2_component_84.biobox	species	Shannon diversity	SAMPLEID	0.659686003236996
+2_component_84.biobox	species	Shannon equitability	SAMPLEID	0.9517257254138748
 2_component_84.biobox	kingdom	True positives	SAMPLEID	1.0
 2_component_84.biobox	kingdom	False negatives	SAMPLEID	1.0
 2_component_84.biobox	kingdom	False positives	SAMPLEID	0.0
@@ -153,31 +153,31 @@ Gold standard	species	Taxon counts	SAMPLEID	2.0
 2_component_84.biobox	genus	Jaccard index	SAMPLEID	0.5
 2_component_84.biobox	species	True positives	SAMPLEID	1.0
 2_component_84.biobox	species	False negatives	SAMPLEID	1.0
-2_component_84.biobox	species	False positives	SAMPLEID	0.0
+2_component_84.biobox	species	False positives	SAMPLEID	1.0
 2_component_84.biobox	species	Completeness	SAMPLEID	0.5
-2_component_84.biobox	species	Purity	SAMPLEID	1.0
-2_component_84.biobox	species	F1 score	SAMPLEID	0.6666666666666666
-2_component_84.biobox	species	Jaccard index	SAMPLEID	0.5
+2_component_84.biobox	species	Purity	SAMPLEID	0.5
+2_component_84.biobox	species	F1 score	SAMPLEID	0.5
+2_component_84.biobox	species	Jaccard index	SAMPLEID	0.3333333333333333
 2_component_84.biobox	kingdom	L1 norm error	SAMPLEID	1.0
 2_component_84.biobox	phylum	L1 norm error	SAMPLEID	1.0
 2_component_84.biobox	class	L1 norm error	SAMPLEID	1.0
-2_component_84.biobox	order	L1 norm error	SAMPLEID	0.9825033647375505
-2_component_84.biobox	family	L1 norm error	SAMPLEID	0.9825033647375505
-2_component_84.biobox	genus	L1 norm error	SAMPLEID	0.9825033647375505
-2_component_84.biobox	species	L1 norm error	SAMPLEID	0.9825033647375505
-2_component_84.biobox	na	Weighted UniFrac error	SAMPLEID	0.09028488111260655
-2_component_84.biobox	na	Unweighted UniFrac error	SAMPLEID	0.8535353535353535
-2_component_84.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	6.930013458950202
-2_component_84.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	10.0
+2_component_84.biobox	order	L1 norm error	SAMPLEID	1.0
+2_component_84.biobox	family	L1 norm error	SAMPLEID	1.0
+2_component_84.biobox	genus	L1 norm error	SAMPLEID	1.0
+2_component_84.biobox	species	L1 norm error	SAMPLEID	1.0
+2_component_84.biobox	na	Weighted UniFrac error	SAMPLEID	0.09075
+2_component_84.biobox	na	Unweighted UniFrac error	SAMPLEID	1.472451790633609
+2_component_84.biobox	na	Weighted UniFrac (CAMI)	SAMPLEID	7.0
+2_component_84.biobox	na	Unweighted UniFrac (CAMI)	SAMPLEID	20.0
 2_component_84.biobox	phylum	Sum of abundances	SAMPLEID	1.0
 2_component_84.biobox	class	Sum of abundances	SAMPLEID	1.0
-2_component_84.biobox	order	Sum of abundances	SAMPLEID	0.9825033647375505
-2_component_84.biobox	family	Sum of abundances	SAMPLEID	0.9825033647375505
-2_component_84.biobox	genus	Sum of abundances	SAMPLEID	0.9825033647375505
-2_component_84.biobox	species	Sum of abundances	SAMPLEID	0.9825033647375505
+2_component_84.biobox	order	Sum of abundances	SAMPLEID	1.0
+2_component_84.biobox	family	Sum of abundances	SAMPLEID	1.0
+2_component_84.biobox	genus	Sum of abundances	SAMPLEID	1.0
+2_component_84.biobox	species	Sum of abundances	SAMPLEID	1.0
 2_component_84.biobox	phylum	Taxon counts	SAMPLEID	1.0
 2_component_84.biobox	class	Taxon counts	SAMPLEID	1.0
 2_component_84.biobox	order	Taxon counts	SAMPLEID	1.0
 2_component_84.biobox	family	Taxon counts	SAMPLEID	1.0
 2_component_84.biobox	genus	Taxon counts	SAMPLEID	1.0
-2_component_84.biobox	species	Taxon counts	SAMPLEID	1.0
+2_component_84.biobox	species	Taxon counts	SAMPLEID	2.0

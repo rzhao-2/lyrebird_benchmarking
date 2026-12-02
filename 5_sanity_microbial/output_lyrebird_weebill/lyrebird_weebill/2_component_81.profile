@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_81.1	9.79	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_251_of_Caudoviricetes; f__novel_family_15_of_novel_order_251_of_Caudoviricetes; g__Alachuavirus; s__Alachuavirus_Xp15

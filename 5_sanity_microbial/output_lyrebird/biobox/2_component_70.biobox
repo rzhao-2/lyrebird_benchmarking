@@ -7,7 +7,10 @@
 1	kingdom	1	d__Viruses	100.0
 3	phylum	1|3	d__Viruses|p__Uroviricota	100.0
 5	class	1|3|5	d__Viruses|p__Uroviricota|c__Caudoviricetes	100.0
-7	order	1|3|5|7	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_128_of_Caudoviricetes	100.0
-9	family	1|3|5|7|9	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_128_of_Caudoviricetes|f__Herelleviridae	100.0
-11	genus	1|3|5|7|9|11	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_128_of_Caudoviricetes|f__Herelleviridae|g__Schiekvirus	100.0
-13	species	1|3|5|7|9|11|13	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_128_of_Caudoviricetes|f__Herelleviridae|g__Schiekvirus|s__Schiekvirus_EfV12	78.1582054309327
+7	order	1|3|5|7	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_89_of_Caudoviricetes	95.65217391304347
+15	order	1|3|5|15	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_79_of_Caudoviricetes	4.3478260869565215
+9	family	1|3|5|7|9	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_89_of_Caudoviricetes|f__novel_family_82_of_novel_order_89_of_Caudoviricetes	90.18952062430323
+16	family	1|3|5|15|16	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_79_of_Caudoviricetes|f__novel_family_30_of_novel_order_79_of_Caudoviricetes	4.3478260869565215
+11	genus	1|3|5|7|9|11	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_89_of_Caudoviricetes|f__novel_family_82_of_novel_order_89_of_Caudoviricetes|g__Pleeduovirus	90.18952062430323
+17	genus	1|3|5|15|16|17	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_79_of_Caudoviricetes|f__novel_family_30_of_novel_order_79_of_Caudoviricetes|g__novel_genus_27_of_novel_subfamily_0_of_novel_family_30_of_novel_order_79_of_Caudoviricetes	4.3478260869565215
+13	species	1|3|5|7|9|11|13	d__Viruses|p__Uroviricota|c__Caudoviricetes|o__novel_order_89_of_Caudoviricetes|f__novel_family_82_of_novel_order_89_of_Caudoviricetes|g__Pleeduovirus|s__Pleeduovirus_PLE2	90.18952062430323

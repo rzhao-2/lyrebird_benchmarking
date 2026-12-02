@@ -1,0 +1,2 @@
+sample	coverage	taxonomy
+2_component_43.1	10.03	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_47_of_Caudoviricetes; f__novel_family_14_of_novel_order_47_of_Caudoviricetes; g__Gilesvirus; s__Gilesvirus_giles

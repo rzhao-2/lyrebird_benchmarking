@@ -1,0 +1,4 @@
+sample	coverage	taxonomy
+marine1.1	0.28	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+marine1.1	9.97	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_40_of_Caudoviricetes; f__novel_family_8_of_novel_order_40_of_Caudoviricetes; g__novel_genus_2_of_novel_subfamily_0_of_novel_family_8_of_novel_order_40_of_Caudoviricetes||Orlajensenviridae; s__Atraxavirus_atraxa
+marine1.1	9.93	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_150_of_Caudoviricetes; f__novel_family_2_of_novel_order_150_of_Caudoviricetes; g__Elemovirus; s__Elemovirus_elemoC

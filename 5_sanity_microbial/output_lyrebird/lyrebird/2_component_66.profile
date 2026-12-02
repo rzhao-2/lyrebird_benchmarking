@@ -1,2 +1,3 @@
 sample	coverage	taxonomy
-2_component_66.1	6.76	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_238_of_Caudoviricetes; f__novel_family_0_of_novel_order_238_of_Caudoviricetes; g__Dhillonvirus; s__Escherichia_phage_rolling
+2_component_66.1	0.11	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes
+2_component_66.1	8.38	Root; d__Viruses; p__Uroviricota; c__Caudoviricetes; o__novel_order_9_of_Caudoviricetes; f__Autographiviridae; g__Teseptimavirus; s__Teseptimavirus_C5

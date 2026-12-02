@@ -1,0 +1,3 @@
+tool	n_samples	n_detected	mean_abs_rel_coverage_error	mean_n_taxa	mean_top_fraction	n_top_at_species	n_top_at_genus	n_top_above_genus	n_truth_genus_name_in_top
+lyrebird	100	99	0.23463	2.74	0.7509999642403052	62	36	2	48
+lyrebird_weebill	100	99	0.29517	2.16	0.8325013218885422	66	32	2	48
